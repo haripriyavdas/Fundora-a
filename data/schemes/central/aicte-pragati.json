@@ -19,7 +19,7 @@
 
   "amount": "₹50,000 / year",
   "amountMax": 50000,
-  "closesOn": "2026-11-30",
+  "closesOn": "2026-12-31",
   "mode": "online",
   "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
   "sourceUrl": "https://scholarships.gov.in/All-Scholarships",
@@ -125,6 +125,7 @@
   ],
   "notes": [
     "2026-11-13: amount (₹50,000 a year), income limit (₹8,00,000 a year), last date (30 Nov 2026) and apply link (NSP) verified by the team against https://scholarships.gov.in/All-Scholarships.",
+    "2026-12-05: NSP scheme list (updated Nov 2026) now shows student applications open till 31-12-2026, so closesOn moved from 30 Nov to 31 Dec 2026.",
     "Benefit breakdown, documents and eligibility wording still come from the 2019–2020 AICTE guidelines PDF (in officialDocuments); re-check them against the current notice.",
     "UNVERIFIED: mode set to online; the PDF doesn't say whether hard copies are needed.",
     "UNVERIFIED: the course list is not in the source, which only says 'technical degree course in an AICTE-approved institution'. The courseCategory list is the AICTE-approved categories Fundora has; review it.",

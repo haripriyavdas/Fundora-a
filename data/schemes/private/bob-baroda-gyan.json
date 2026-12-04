@@ -1,0 +1,59 @@
+{
+  "id": "bob-baroda-gyan",
+  "name": "Bank of Baroda Baroda Gyan Education Loan",
+  "provider": "Bank of Baroda",
+  "providerType": "bank",
+  "aidType": "loan",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "Up to ₹25 lakh (₹1.25 crore for medical/aviation); no collateral up to ₹7.5 lakh",
+  "amountMax": 12500000,
+  "closesOn": null,
+  "mode": "online",
+  "portal": { "name": "PM-Vidyalaxmi portal", "url": "https://pmvidyalaxmi.co.in/" },
+  "sourceUrl": "https://bankofbaroda.bank.in/loans/education-loan/baroda-gyan",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A Bank of Baroda education loan for higher studies in India. No collateral is needed up to ₹7.5 lakh, and girls get 0.50% off the interest rate.",
+  "benefits": [
+    "Loan up to ₹25 lakh; up to ₹1.25 crore for medical and aviation courses",
+    "No collateral up to ₹7.5 lakh (parent as co-obligant)",
+    "0.50% lower interest rate for girl students"
+  ],
+  "eligibilityText": [
+    "Resident Indian admitted to a higher education course in India",
+    "Above ₹7.5 lakh: tangible collateral and assignment of future income"
+  ],
+
+  "rules": [
+    {
+      "field": "nationality",
+      "op": "eq",
+      "value": "indian",
+      "hard": true,
+      "label": "Resident Indians"
+    }
+  ],
+
+  "documents": [
+    { "id": "admission-letter", "name": "Admission letter" },
+    { "id": "fee-structure", "name": "Fee structure" },
+    { "id": "marks-cards", "name": "Academic records" },
+    { "id": "kyc", "name": "KYC of student and co-borrower" },
+    { "id": "income-proof", "name": "Co-borrower's income proof" }
+  ],
+  "steps": [
+    {
+      "title": "Apply",
+      "text": "Apply through the PM-Vidyalaxmi portal (choose Bank of Baroda), at a branch or on the Bank of Baroda website."
+    }
+  ],
+  "helpline": { "phone": "1800 5700 / 1800 5000 (toll free)" },
+  "notes": [
+    "2026-12-05: limits, collateral thresholds, 0.50% girls' concession and helpline from the Baroda Gyan page (partly from a model summary of a long page; re-check).",
+    "UNVERIFIED: interest rate. The page shows conflicting rates (BRLLR + 1.90–2.00%, about 10.05–10.15%), so no rate is stated in amount.",
+    "UNVERIFIED: document list is generic; the page summary didn't list documents for Baroda Gyan specifically."
+  ]
+}

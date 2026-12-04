@@ -1,0 +1,131 @@
+{
+  "id": "pm-usp-csss",
+  "name": "PM-USP Central Sector Scheme of Scholarship for College and University Students",
+  "provider": "Department of Higher Education, Ministry of Education",
+  "providerType": "central",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "₹12,000 / year (₹20,000 in years 4–5 of technical courses)",
+  "amountMax": 20000,
+  "opensOn": "2026-06-02",
+  "closesOn": "2026-12-31",
+  "mode": "online",
+  "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
+  "sourceUrl": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf",
+  "verifiedOn": "2026-12-04",
+
+  "about": "A merit-cum-means scholarship from the Ministry of Education for students who scored in the top 20 percentile of their Class 12 board and joined a regular degree course. About 82,000 fresh scholarships are given each year, split by state board.",
+  "benefits": [
+    "₹12,000 a year for the first three years of a degree",
+    "₹20,000 a year in the 4th and 5th year of technical courses (B.Tech/BE get ₹20,000 in the 4th year)",
+    "Paid straight into your Aadhaar-linked bank account"
+  ],
+  "eligibilityText": [
+    "Passed Class 12 last academic year and are above the 80th percentile of successful candidates in your stream on your board's list",
+    "Admitted to the first year of a regular degree course (not distance or correspondence, not a diploma)",
+    "Family income up to ₹4.5 lakh a year",
+    "Not getting any other scholarship or fee reimbursement",
+    "Students who took a gap year after Class 12 can't apply as fresh applicants"
+  ],
+
+  "rules": [
+    {
+      "field": "yearOfStudy",
+      "op": "eq",
+      "value": 1,
+      "hard": true,
+      "label": "First year of a regular degree course (fresh application)"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 450000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹4.5 lakh a year"
+    },
+    {
+      "field": "class12Percent",
+      "op": "gte",
+      "value": 80,
+      "nearMargin": 5,
+      "label": "Top 20 percentile of your Class 12 board (approximated as 80% marks)"
+    },
+    {
+      "field": "hasOtherScholarship",
+      "op": "eq",
+      "value": false,
+      "label": "Not getting any other scholarship or fee reimbursement"
+    }
+  ],
+  "renewal": {
+    "minAttendancePercent": 75,
+    "text": "Apply for renewal on NSP every year. You need at least 50% marks in the annual exam and at least 75% attendance."
+  },
+
+  "documents": [
+    { "id": "class12-marksheet", "name": "Class 12 marks card" },
+    {
+      "id": "income-certificate",
+      "name": "Family income certificate",
+      "note": "From the competent authority"
+    },
+    { "id": "bonafide-certificate", "name": "Bonafide certificate from your college" },
+    {
+      "id": "bank-aadhaar-seeded",
+      "name": "Bank account in your name, seeded with Aadhaar",
+      "note": "The money is paid only to an Aadhaar-seeded account"
+    },
+    {
+      "id": "caste-certificate",
+      "name": "Caste certificate",
+      "note": "Only for SC, ST and OBC students"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Create your One-Time Registration (OTR)",
+      "text": "On the National Scholarship Portal, register with your mobile number and complete Aadhaar e-KYC. Your name and father's name must match your Class 12 marks card exactly, or the scheme won't show up."
+    },
+    {
+      "title": "Start a post-matric application",
+      "text": "Log in with your OTR, pick your domicile state and the Post-Matric option, then select the PM-USP Central Sector Scheme of Scholarship."
+    },
+    {
+      "title": "Fill and submit",
+      "text": "Fill in your academic and category details, upload the documents, and submit before the last date. You can't edit after your college verifies it."
+    },
+    {
+      "title": "Get your college to verify",
+      "text": "Your college, then the state nodal officer, verify the application on NSP. Follow up with your college's scholarship section."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "PM-USP CSSS FAQs 2025-26",
+      "kind": "faq",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf"
+    },
+    {
+      "title": "CSSS guidelines",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_06022024.pdf"
+    }
+  ],
+  "importantDates": [
+    { "label": "Applications open", "date": "2026-06-02" },
+    { "label": "Last date for students", "date": "2026-12-31" },
+    { "label": "College verification ends", "date": "2027-01-15" }
+  ],
+  "notes": [
+    "2026-12-04: amounts, ₹4.5 lakh income limit, 80th-percentile rule, exclusions and renewal (50% marks, 75% attendance) read from the official FAQ 2025-26 and the guidelines PDF on scholarships.gov.in.",
+    "Many aggregator sites (Testbook, Buddy4Study) say the income limit is ₹8 lakh. The official FAQ and guidelines both say ₹4.5 lakh, so this file uses ₹4.5 lakh.",
+    "CONFLICT: the NSP scheme list (scholarships.gov.in/public/All-Scholarships, updated Nov 2026) shows 'Student Application Open till 31-12-2026', but an announcement on the NSP home page says the CSSS last date is 30-11-2026. Using 31-12-2026 from the scheme list; re-check on NSP.",
+    "The real test is 'top 20 percentile of your board', which varies by board and year. Fundora has no percentile field, so class12Percent ≥ 80 is a rough stand-in (soft rule). Review if it gives wrong results.",
+    "Genuineness: official Ministry of Education scheme running since 2008, listed on NSP for 2026-27. Students commonly report payment delays caused by Aadhaar seeding and PFMS (Careers360 reporting on NSP delays); no helpline added because the PFMS number was only found on third-party guides."
+  ]
+}

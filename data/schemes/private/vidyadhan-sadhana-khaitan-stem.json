@@ -1,0 +1,110 @@
+{
+  "id": "vidyadhan-sadhana-khaitan-stem",
+  "name": "Shrimati Sadhana Khaitan Vidyadhan Scholarship for Women in STEM (Mathura)",
+  "provider": "Sarojini Damodaran Foundation (Vidyadhan)",
+  "providerType": "private",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": [
+    "science",
+    "engineering",
+    "computer-it",
+    "medicine",
+    "dental",
+    "pharmacy",
+    "agriculture",
+    "nursing"
+  ],
+  "states": ["UP"],
+
+  "amount": "₹15,000–₹75,000 / year",
+  "amountMax": 75000,
+  "closesOn": "2026-12-20",
+  "mode": "online",
+  "portal": { "name": "Vidyadhan", "url": "https://www.vidyadhan.org/apply" },
+  "sourceUrl": "https://www.vidyadhan.org/apply",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A Vidyadhan scholarship for girls from Mathura District, Uttar Pradesh, starting MBBS, engineering, B.Sc or another STEM degree. Selection is by application and interview; scholars also get mentoring.",
+  "benefits": ["₹15,000 to ₹75,000 a year depending on the course", "Mentoring from Vidyadhan"],
+  "eligibilityText": [
+    "Girl students from Mathura District, Uttar Pradesh (Class 12 completed in, or studying in, Mathura District)",
+    "First-year admission in 2026-27 to MBBS, engineering, B.Sc or another STEM course",
+    "At least 70% in Class 12 (60% for students with disabilities)",
+    "Family income below ₹3 lakh a year"
+  ],
+
+  "rules": [
+    {
+      "field": "gender",
+      "op": "eq",
+      "value": "female",
+      "hard": true,
+      "label": "Girl students"
+    },
+    {
+      "field": "domicileState",
+      "op": "eq",
+      "value": "UP",
+      "hard": true,
+      "label": "From Mathura District, Uttar Pradesh"
+    },
+    {
+      "field": "yearOfStudy",
+      "op": "eq",
+      "value": 1,
+      "hard": true,
+      "label": "First-year admission in 2026-27"
+    },
+    {
+      "field": "class12Percent",
+      "op": "gte",
+      "value": 70,
+      "nearMargin": 5,
+      "label": "At least 70% in Class 12 (60% with a disability)"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 300000,
+      "nearMargin": 50000,
+      "label": "Family income below ₹3 lakh a year"
+    }
+  ],
+
+  "documents": [
+    { "id": "class12-marksheet", "name": "Class 12 marks sheet" },
+    { "id": "class10-marksheet", "name": "Class 10 marks sheet" },
+    {
+      "id": "income-certificate",
+      "name": "Income certificate",
+      "note": "A ration card is not accepted"
+    },
+    { "id": "photo", "name": "Photograph" }
+  ],
+  "steps": [
+    {
+      "title": "Register and apply",
+      "text": "Register as a student on the Vidyadhan site and apply for the Sadhana Khaitan Women in STEM scholarship before 20 December 2026."
+    },
+    {
+      "title": "Interview",
+      "text": "Shortlisted students are interviewed between 25 and 30 December 2026."
+    }
+  ],
+  "importantDates": [
+    { "label": "Last date to apply", "date": "2026-12-20" },
+    { "label": "Interviews begin", "date": "2026-12-25" }
+  ],
+  "helpline": {
+    "phone": "+91 9663517131",
+    "email": "vidyadhan.up@sdfoundationindia.com",
+    "hours": "8 am – 8 pm, all days"
+  },
+  "notes": [
+    "2026-12-05: eligibility, amount, documents, dates and helpline from vidyadhan.org/apply.",
+    "UNEXPRESSIBLE: the profile has no district, so every UP girl sees this; only Mathura District students qualify.",
+    "Course list is our mapping of 'MBBS, Engineering, BSc or other STEM'.",
+    "Genuineness: Sarojini Damodaran Foundation (founded by an Infosys co-founder's family) has run Vidyadhan since 1999."
+  ]
+}

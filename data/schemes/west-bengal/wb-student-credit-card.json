@@ -1,0 +1,89 @@
+{
+  "id": "wb-student-credit-card",
+  "name": "West Bengal Student Credit Card Scheme",
+  "provider": "Department of Higher Education, Government of West Bengal",
+  "providerType": "state",
+  "aidType": "loan",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["WB"],
+
+  "amount": "Collateral-free loan up to ₹10 lakh at 4% simple interest",
+  "amountMax": 1000000,
+  "closesOn": null,
+  "mode": "online",
+  "portal": {
+    "name": "WB Student Credit Card",
+    "url": "https://wbscc.wb.gov.in/Applicant_Registration"
+  },
+  "sourceUrl": "https://wbscc.wb.gov.in/",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A West Bengal Government education loan of up to ₹10 lakh with no collateral, at 4% simple interest a year, from cooperative and public/private sector banks. It covers school, UG, PG and professional courses in India or abroad, and coaching for competitive exams.",
+  "benefits": [
+    "Loan up to ₹10 lakh with no collateral",
+    "4% simple interest a year; 1% concession if you pay the interest in full during your studies",
+    "Up to 15 years to repay, including the moratorium",
+    "Covers UG, PG, professional degrees and coaching for engineering, medical, law, IAS, IPS and WBCS exams"
+  ],
+  "eligibilityText": [
+    "Studying (or admitted to) a course in India or abroad",
+    "Up to 40 years old when you apply",
+    "Other criteria are in the scheme's gazette notification (30-06-2021)"
+  ],
+
+  "rules": [
+    {
+      "field": "age",
+      "op": "lte",
+      "value": 40,
+      "nearMargin": 1,
+      "label": "Up to 40 years old"
+    }
+  ],
+
+  "documents": [
+    { "id": "admission-proof", "name": "Admission proof and fee structure" },
+    { "id": "marks-cards", "name": "Marks cards" },
+    {
+      "id": "domicile-certificate",
+      "name": "West Bengal residence proof",
+      "note": "UNVERIFIED: see the student manual"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Register",
+      "text": "Register on the WBSCC portal (there's a separate link for courses outside India)."
+    },
+    {
+      "title": "Apply",
+      "text": "Fill the application and upload documents. The student manual on the portal explains each step."
+    },
+    {
+      "title": "Loan sanctioned",
+      "text": "Your application goes to the bank, which sanctions the loan."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "Gazette notification of the scheme (30-06-2021)",
+      "kind": "notification",
+      "format": "pdf",
+      "url": "https://wbscc.wb.gov.in/assets/SCC_Schme_Gazette_Notification.pdf",
+      "publishedOn": "2021-06-30"
+    },
+    {
+      "title": "Student manual",
+      "kind": "guide",
+      "format": "pdf",
+      "url": "https://wbscc.wb.gov.in/assets/StudentManual.pdf"
+    }
+  ],
+  "helpline": { "phone": "1800-102-8014 (toll free)", "email": "support-wbscc@bangla.gov.in" },
+  "notes": [
+    "2026-12-05: loan amount, interest, concession, age limit, repayment, courses, steps and helpline from the WBSCC home page.",
+    "UNVERIFIED: domicile and documents. The home page doesn't state a domicile rule or document list; they're in the gazette notification and student manual, which we didn't read. states is WB because it is a WB government scheme; check the notification.",
+    "closesOn null: the portal takes applications all year (no window shown)."
+  ]
+}

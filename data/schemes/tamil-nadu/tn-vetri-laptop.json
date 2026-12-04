@@ -1,0 +1,70 @@
+{
+  "id": "tn-vetri-laptop",
+  "name": "Tamil Nadu Vetri Laptop Scheme for College Students",
+  "provider": "Higher Education Department, Government of Tamil Nadu (procurement by ELCOT)",
+  "providerType": "state",
+  "aidType": "device",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["TN"],
+
+  "amount": "Free laptop",
+  "mode": "online",
+  "portal": { "name": "ELCOT College Student Laptop", "url": "https://elcotlaptop.tn.gov.in/home" },
+  "sourceUrl": "https://elcotlaptop.tn.gov.in/faq",
+  "verifiedOn": "2026-12-04",
+
+  "about": "A Tamil Nadu Government scheme, announced in the 2026-27 budget with ₹2,000 crore, to give free laptops to college students in the state. There is no application: students are picked from the UMIS records their college keeps.",
+  "benefits": ["A free laptop; students pay nothing"],
+  "eligibilityText": [
+    "College students in Tamil Nadu who meet the criteria the Higher Education Department is still finalising",
+    "No application form: your college must enter your details correctly in the UMIS portal",
+    "Distribution dates will be announced through your college"
+  ],
+
+  "rules": [
+    {
+      "field": "institutionState",
+      "op": "eq",
+      "value": "TN",
+      "hard": true,
+      "label": "Studying at a college in Tamil Nadu"
+    },
+    {
+      "field": "institutionType",
+      "op": "in",
+      "value": ["govt", "aided"],
+      "hard": true,
+      "label": "Government or government-aided college"
+    }
+  ],
+
+  "documents": [
+    {
+      "id": "umis-record",
+      "name": "Your correct details in UMIS",
+      "note": "Entered by your college; nothing to upload yourself"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Check your UMIS details with your college",
+      "text": "Ask your college office to confirm your details are entered correctly in the UMIS portal. Beneficiaries are taken from UMIS."
+    },
+    {
+      "title": "Wait for your college to announce distribution",
+      "text": "Your college will tell you when and where laptops are handed out. Don't pay anyone; the laptop is free."
+    },
+    {
+      "title": "Raise a grievance if you're left out",
+      "text": "Use the grievance link on the ELCOT laptop site or call the toll-free helpline."
+    }
+  ],
+  "helpline": { "phone": "1800 5999 000 (toll free)", "hours": "10 am – 5 pm, working days" },
+  "notes": [
+    "2026-12-04: no-application process, UMIS, free of cost, ₹2,000 crore, helpline from the official ELCOT laptop site (home, FAQ, eligibility pages).",
+    "UNVERIFIED: the official eligibility page says 'The Eligibility Criteria will be finalised by the Higher Education Department.' The government/aided-college rule comes from a PTI report (Careers360, 7 Nov 2026): first and second-year UG, diploma and ITI students in government and state-aided colleges, plus 3rd/4th-year professional students who missed it in 2025-26. Update rules once the criteria are published.",
+    "closesOn left out: there is no application window.",
+    "Genuineness: the earlier round (Jan 2026) reached over 9.37 lakh students by March 2026 (IANS). Any site asking students to pay or apply for this laptop is fake."
+  ]
+}

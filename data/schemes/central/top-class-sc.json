@@ -1,0 +1,114 @@
+{
+  "id": "top-class-sc",
+  "name": "Scheme of Top Class Scholarship for SC Students",
+  "provider": "Department of Social Justice & Empowerment, Ministry of Social Justice & Empowerment",
+  "providerType": "central",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "Full tuition (up to ₹2 lakh/yr in private institutes) + ₹86,000 in year 1, ₹41,000 after",
+  "amountMax": 286000,
+  "opensOn": "2026-06-01",
+  "closesOn": "2026-12-31",
+  "mode": "online",
+  "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
+  "sourceUrl": "https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A Government of India scholarship for Scheduled Caste students admitted to the first year of a full-time course at a notified 'top class' institution such as an IIT, IIM, NIT, AIIMS, NLU, NIFT, NID or a NAAC A+/A++ or top-100 NIRF college. Each notified institution gets a fixed number of slots, filled by entrance merit.",
+  "benefits": [
+    "Full tuition fee and non-refundable charges, capped at ₹2 lakh a year for private institutions",
+    "Academic allowance of ₹86,000 in the first year and ₹41,000 every later year, for living costs, books and a computer or laptop",
+    "Paid by DBT straight to you; you must pay the fee to your institute within a month",
+    "Continues until the course ends if you are promoted each year"
+  ],
+  "eligibilityText": [
+    "Scheduled Caste students",
+    "Total family income from all sources up to ₹8 lakh a year",
+    "Admitted to the first year of a full-time course at an institution notified under the scheme (fresh awards are for 1st-year students only)",
+    "30% of each institution's slots are reserved for SC girls",
+    "Not for more than 2 siblings in a family; changing your institute ends the scholarship"
+  ],
+
+  "rules": [
+    {
+      "field": "category",
+      "op": "eq",
+      "value": "SC",
+      "hard": true,
+      "label": "Scheduled Caste students"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 800000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹8 lakh a year"
+    },
+    {
+      "field": "yearOfStudy",
+      "op": "eq",
+      "value": 1,
+      "hard": true,
+      "label": "Fresh awards only for 1st-year students"
+    }
+  ],
+  "renewal": {
+    "text": "Apply for renewal on NSP every year. Your institute verifying it means you were promoted. Failing to get promoted stops it until you are promoted; changing institute ends it."
+  },
+
+  "documents": [
+    { "id": "caste-certificate", "name": "SC caste certificate", "note": "Uploaded on NSP" },
+    {
+      "id": "income-certificate",
+      "name": "Income certificate",
+      "note": "Self-employed parents: from a revenue officer not below Tehsildar. Employed parents: from the employer"
+    },
+    { "id": "admission-proof", "name": "Admission rank and fee details" },
+    {
+      "id": "sibling-affidavit",
+      "name": "Affidavit that you are not the third sibling getting this scholarship"
+    },
+    { "id": "bank-aadhaar-seeded", "name": "Bank account in your name, linked with Aadhaar" }
+  ],
+  "steps": [
+    {
+      "title": "Check your institute is notified",
+      "text": "Ask your institute's scholarship office whether it is on the Top Class list for SC students and how many slots it has."
+    },
+    {
+      "title": "Apply on NSP",
+      "text": "Register on the National Scholarship Portal and apply for 'Central Sector Scholarship of Top Class Education for SC Students'. Upload your caste and income certificates, bank details, admission rank and fee details."
+    },
+    {
+      "title": "Institute verification",
+      "text": "Your institute ranks applicants by entrance merit and verifies them on NSP (usually by 31 October). Follow up with the nodal officer."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "Scheme guidelines (applicable from 2025-26)",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf"
+    },
+    {
+      "title": "FAQ",
+      "kind": "faq",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018_FAQ.pdf"
+    }
+  ],
+  "importantDates": [
+    { "label": "Applications open", "date": "2026-06-01" },
+    { "label": "Last date for students", "date": "2026-12-31" }
+  ],
+  "notes": [
+    "2026-12-05: income limit, amounts, first-year rule, 30% girls, 2-sibling limit and institution criteria from the guidelines 'applicable from 2025-26' linked on NSP. Dates from the NSP 2026-27 scheme list.",
+    "amountMax = ₹2 lakh private-institute tuition cap + ₹86,000 first-year allowance. Government institutes have no stated tuition cap.",
+    "UNEXPRESSIBLE: 'admitted to a notified institution' can't be a rule; it's in eligibilityText.",
+    "Genuineness: long-running MoSJE scheme on NSP; payments are DBT from the Ministry."
+  ]
+}

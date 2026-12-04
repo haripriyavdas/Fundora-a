@@ -1,0 +1,101 @@
+{
+  "id": "ka-vidyasiri",
+  "name": "Vidyasiri – Food and Accommodation Assistance (Backward Classes Welfare)",
+  "provider": "Backward Classes Welfare Department, Government of Karnataka",
+  "providerType": "state",
+  "aidType": "hostel",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["KA"],
+
+  "amount": "₹1,500 / month for 10 months (₹15,000 a year)",
+  "amountMax": 15000,
+  "closesOn": "2026-11-30",
+  "mode": "online",
+  "portal": {
+    "name": "State Scholarship Portal (Post-matric)",
+    "url": "https://ssp.postmatric.karnataka.gov.in/"
+  },
+  "sourceUrl": "https://bcwd.karnataka.gov.in/44/vidyasiri/kn",
+  "verifiedOn": "2026-12-05",
+
+  "about": "Karnataka pays ₹1,500 a month for food and accommodation to backward-class students who couldn't get a government hostel seat and study away from home.",
+  "benefits": [
+    "₹1,500 a month for 10 months of the academic year (₹15,000)",
+    "Paid by RTGS to your Aadhaar-linked bank account"
+  ],
+  "eligibilityText": [
+    "Permanent resident of Karnataka, OBC (Category-1, 2A, 3A or 3B)",
+    "Family income: Category-1 up to ₹2.5 lakh; 2A, 3A, 3B up to ₹1 lakh a year",
+    "Post-matric course at a government, aided, local-body or recognised private college under a Karnataka university",
+    "Rural students at least 5 km from the college; urban students studying in another town",
+    "First-time applicants: previous year marks of 55% (Category-1) or 65% (2A, 3A, 3B)",
+    "Only one of hostel admission or this allowance; only two sons per family (no limit for daughters)"
+  ],
+
+  "rules": [
+    {
+      "field": "category",
+      "op": "eq",
+      "value": "OBC",
+      "hard": true,
+      "label": "Backward classes (Category-1, 2A, 3A, 3B)"
+    },
+    {
+      "field": "domicileState",
+      "op": "eq",
+      "value": "KA",
+      "hard": true,
+      "label": "Permanent resident of Karnataka"
+    },
+    {
+      "field": "institutionState",
+      "op": "eq",
+      "value": "KA",
+      "hard": true,
+      "label": "College in Karnataka"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 250000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹2.5 lakh (Category-1) or ₹1 lakh (2A, 3A, 3B)"
+    }
+  ],
+
+  "documents": [
+    { "id": "caste-income-certificate", "name": "Caste and income certificate (RD number)" },
+    { "id": "sslc-registration", "name": "SSLC registration number" },
+    { "id": "college-admission-number", "name": "College admission / registration number" },
+    { "id": "udid-card", "name": "UDID card", "note": "Only if you have a disability" },
+    { "id": "bank-aadhaar-seeded", "name": "Bank account linked with Aadhaar" },
+    { "id": "nsp-otr", "name": "NSP One-Time Registration (OTR) number" }
+  ],
+  "steps": [
+    {
+      "title": "Get your NSP OTR",
+      "text": "OTR on the National Scholarship Portal is mandatory for OBC applicants on SSP."
+    },
+    {
+      "title": "Apply on SSP Post-matric",
+      "text": "Log in to the Karnataka SSP post-matric portal, fill your details and select Vidyasiri food and accommodation."
+    },
+    {
+      "title": "Get help",
+      "text": "BCWD helpline 8050770004 or bcwd.scholarship@karnataka.gov.in; SSP helpline 1902."
+    }
+  ],
+  "importantDates": [{ "label": "Last date for 2026-27 (extended)", "date": "2026-11-30" }],
+  "helpline": {
+    "phone": "8050770004",
+    "email": "bcwd.scholarship@karnataka.gov.in",
+    "hours": "10:30 am – 5:30 pm"
+  },
+  "notes": [
+    "2026-12-05: amount, income limits, distance rule, marks and exclusions from the BCWD Vidyasiri page; 2026-27 last date (30.11.2026, extended) from the BCWD 2026-27 post-matric notice page.",
+    "UNEXPRESSIBLE: income limit differs by sub-category (Cat-1 ₹2.5 lakh, 2A/3A/3B ₹1 lakh); the profile has only OBC, so the rule uses ₹2.5 lakh. Students in 2A/3A/3B earning ₹1–2.5 lakh will wrongly see 'eligible'.",
+    "UNVERIFIED: marks. The Vidyasiri page says 55%/65%; the BCWD fee-concession page says 50%/60%. No marks rule added.",
+    "The SSP post-matric site failed our fetch with a TLS certificate error; the link is the one BCWD's page uses."
+  ]
+}

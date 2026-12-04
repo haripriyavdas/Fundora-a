@@ -1,0 +1,87 @@
+{
+  "id": "icar-nts-ug",
+  "name": "ICAR National Talent Scholarship for Undergraduates (NTS-UG)",
+  "provider": "Indian Council of Agricultural Research (ICAR), Department of Agricultural Research and Education",
+  "providerType": "central",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["agriculture"],
+  "states": ["ALL"],
+
+  "amount": "₹3,000 / month for the whole degree",
+  "amountMax": 36000,
+  "opensOn": "2026-06-01",
+  "closesOn": "2026-12-31",
+  "mode": "online",
+  "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
+  "sourceUrl": "https://scholarships.gov.in/public/FAQ/FAQsforICAR_NTS-UG_3103.pdf",
+  "verifiedOn": "2026-12-05",
+
+  "about": "An ICAR scholarship for students admitted to a Bachelor's programme through CUET (ICAR-UG) on an All India Quota seat at an agricultural university outside their home state. Everyone who meets this condition gets it; there is no separate selection.",
+  "benefits": [
+    "₹3,000 a month for the full length of the degree",
+    "Paid by DBT to an Aadhaar-linked bank account"
+  ],
+  "eligibilityText": [
+    "Admitted through CUET (ICAR-UG) to an ICAR All India Quota seat",
+    "The agricultural university must be outside your state of domicile",
+    "Students admitted through a state university's own entrance test are not eligible"
+  ],
+
+  "rules": [
+    {
+      "field": "courseCategory",
+      "op": "eq",
+      "value": "agriculture",
+      "hard": true,
+      "label": "Bachelor's in agriculture or a related discipline"
+    }
+  ],
+  "renewal": {
+    "text": "Continues with good conduct and a minimum OGPA/CGPA of 7.00 out of 10 (6.50 for SC/ST). It stops if you fail any paper, change discipline or university, or miss a regular exam.",
+    "minCgpa": 7
+  },
+
+  "documents": [
+    {
+      "id": "icar-award-letter",
+      "name": "Award letter issued by ICAR",
+      "note": "May be asked for on NSP"
+    },
+    { "id": "admission-proof", "name": "CUET (ICAR-UG) AIQ admission proof" },
+    { "id": "bank-aadhaar-seeded", "name": "Bank account in your name, linked with Aadhaar" }
+  ],
+  "steps": [
+    {
+      "title": "Get admission through ICAR AIQ",
+      "text": "Take CUET (ICAR-UG) and take an All India Quota seat at an agricultural university outside your home state. You are then automatically eligible."
+    },
+    {
+      "title": "Complete the NSP form",
+      "text": "Fill the ICAR NTS-UG form on the National Scholarship Portal so the money can be released; keep your ICAR award letter ready."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "ICAR NTS-UG FAQ",
+      "kind": "faq",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/FAQ/FAQsforICAR_NTS-UG_3103.pdf"
+    },
+    {
+      "title": "ICAR NTS guidelines (2016)",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/GuidelinesforICAR_NTS_Scholarship_3103_3104.pdf"
+    }
+  ],
+  "importantDates": [
+    { "label": "NSP window opens", "date": "2026-06-01" },
+    { "label": "NSP last date", "date": "2026-12-31" }
+  ],
+  "notes": [
+    "2026-12-05: ₹3,000/month, AIQ-outside-home-state rule, no separate selection and CGPA 7.00 (6.50 SC/ST) from the ICAR NTS-UG FAQ (2025) linked on NSP. The older 2016 guidelines say ₹2,000/month; the FAQ is newer, so ₹3,000 is used.",
+    "UNEXPRESSIBLE: 'institution state differs from domicile state' and 'admitted through CUET (ICAR-UG) AIQ' can't be rules. Students in their home state will see 'eligible' and should read eligibilityText.",
+    "Genuineness: ICAR scheme listed on NSP 2026-27."
+  ]
+}

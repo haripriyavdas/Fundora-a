@@ -1,0 +1,107 @@
+{
+  "id": "pm-usp-csis",
+  "name": "PM-USP Central Sector Interest Subsidy (CSIS) on Education Loans",
+  "provider": "Department of Higher Education, Ministry of Education",
+  "providerType": "central",
+  "aidType": "loan",
+  "level": "UG",
+  "courses": [
+    "engineering",
+    "computer-it",
+    "architecture",
+    "medicine",
+    "dental",
+    "pharmacy",
+    "nursing",
+    "law"
+  ],
+  "states": ["ALL"],
+
+  "amount": "Full interest during moratorium on loans up to ₹10 lakh",
+  "closesOn": null,
+  "mode": "online",
+  "portal": { "name": "PM-Vidyalaxmi portal", "url": "https://pmvidyalaxmi.co.in" },
+  "sourceUrl": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf",
+  "verifiedOn": "2026-12-04",
+
+  "about": "The Government of India pays all the interest on your education loan during the course and one year after it, if your family income is up to ₹4.5 lakh and you study a technical or professional course in India. It is now run through the PM-Vidyalaxmi portal.",
+  "benefits": [
+    "100% of the interest on your education loan during the moratorium (course period plus one year), on loans up to ₹10 lakh",
+    "No cap on the number of students who can get it",
+    "Credited through the PM-Vidyalaxmi Digital Rupee wallet to your loan account"
+  ],
+  "eligibilityText": [
+    "Family income up to ₹4.5 lakh a year",
+    "Technical or professional course at an approved NAAC-accredited institution or an NBA-accredited course, recognised by bodies such as the Medical, Nursing, Bar, Pharmacy or Dental Council",
+    "Education loan taken from a bank for study in India",
+    "Not getting any other central or state scholarship, interest subvention or fee reimbursement",
+    "Available only once: for a UG, PG or integrated course"
+  ],
+
+  "rules": [
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 450000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹4.5 lakh a year"
+    },
+    {
+      "field": "courseCategory",
+      "op": "in",
+      "value": [
+        "engineering",
+        "computer-it",
+        "architecture",
+        "medicine",
+        "dental",
+        "pharmacy",
+        "nursing",
+        "law"
+      ],
+      "hard": true,
+      "label": "Technical or professional course"
+    },
+    {
+      "field": "hasOtherScholarship",
+      "op": "eq",
+      "value": false,
+      "label": "Not getting another government scholarship, interest subvention or fee reimbursement"
+    }
+  ],
+
+  "documents": [
+    {
+      "id": "income-certificate",
+      "name": "Family income certificate",
+      "note": "From the State Government's authorised authority"
+    },
+    { "id": "admission-proof", "name": "Admission proof" },
+    { "id": "loan-sanction", "name": "Education loan sanction from your bank" }
+  ],
+  "steps": [
+    {
+      "title": "Take an education loan",
+      "text": "Apply for an education loan through the PM-Vidyalaxmi portal or your bank."
+    },
+    {
+      "title": "Claim the interest subsidy",
+      "text": "After the loan is disbursed, claim the interest subsidy on the PM-Vidyalaxmi portal with your income certificate. It goes to your Digital Rupee wallet and then to your loan account."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "PM Vidyalaxmi Scheme backgrounder (PIB, 29 July 2026), includes CSIS",
+      "kind": "factsheet",
+      "format": "pdf",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf",
+      "publishedOn": "2026-07-29"
+    }
+  ],
+  "notes": [
+    "2026-12-04: income limit, ₹10 lakh cap, moratorium, 'no slot limit' and portal from the PIB backgrounder (29 July 2026), which says CSIS is now run through the PM-Vidyalaxmi portal. The CSIS page on education.gov.in refused our fetch (403).",
+    "UNVERIFIED: the course list. The source says 'technical/professional courses' approved by bodies such as the Medical, Nursing, Bar, Pharmacy and Dental Councils; engineering, computer-it and architecture are added as AICTE technical courses. Review.",
+    "UNEXPRESSIBLE: 'NAAC-accredited institution / NBA-accredited course' and 'has an education loan' can't be rules.",
+    "Genuineness: PIB reports 35,777 active wallets and ₹57.66 crore disbursed as of 22 July 2026, plus 4,14,844 claims worth ₹892.81 crore for 2024-25."
+  ]
+}

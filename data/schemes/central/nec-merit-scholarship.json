@@ -1,0 +1,123 @@
+{
+  "id": "nec-merit-scholarship",
+  "name": "NEC Merit Scholarship (Financial Support to Students of NER for Higher Professional Courses)",
+  "provider": "North Eastern Council (NEC), Ministry of Development of North Eastern Region",
+  "providerType": "central",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["AR", "AS", "MN", "ML", "MZ", "NL", "SK", "TR"],
+
+  "amount": "₹22,000 / year for degree courses",
+  "amountMax": 22000,
+  "closesOn": "2026-12-31",
+  "mode": "online",
+  "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
+  "sourceUrl": "https://scholarships.gov.in/public/schemeGuidelines/NEC_1234_G.pdf",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A North Eastern Council scholarship for permanent residents of the eight North Eastern states studying anywhere in India. 1,000 fresh degree-level scholarships a year, shared state-wise and awarded on Class 12 marks.",
+  "benefits": [
+    "₹22,000 a year for degree courses, for the full course",
+    "Paid by NEC straight to your bank account through DBT"
+  ],
+  "eligibilityText": [
+    "Permanent resident of Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim or Tripura",
+    "At least 60% in Class 12 from a recognised board",
+    "Parents' or guardian's income up to ₹8 lakh a year",
+    "Apply only in the first year of the course; later years are renewals",
+    "No other scholarship or financial help at the same time; in-service candidates are not eligible"
+  ],
+
+  "rules": [
+    {
+      "field": "domicileState",
+      "op": "in",
+      "value": ["AR", "AS", "MN", "ML", "MZ", "NL", "SK", "TR"],
+      "hard": true,
+      "label": "Permanent resident of a North Eastern state"
+    },
+    {
+      "field": "yearOfStudy",
+      "op": "eq",
+      "value": 1,
+      "hard": true,
+      "label": "Fresh applications only in the first year of the course"
+    },
+    {
+      "field": "class12Percent",
+      "op": "gte",
+      "value": 60,
+      "nearMargin": 5,
+      "label": "At least 60% in Class 12"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 800000,
+      "nearMargin": 50000,
+      "label": "Parents' income up to ₹8 lakh a year"
+    },
+    {
+      "field": "hasOtherScholarship",
+      "op": "eq",
+      "value": false,
+      "label": "Not getting any other scholarship or financial help"
+    }
+  ],
+  "renewal": {
+    "text": "Renew on NSP every year with your last marks sheet. You must pass or be promoted with no backlog older than a year. Any break, change of subject or change of institution ends it."
+  },
+
+  "documents": [
+    {
+      "id": "permanent-residence-certificate",
+      "name": "Permanent Residential Certificate",
+      "note": "From the Deputy/Additional Deputy Commissioner or SDO in your NE state (Sikkim: Certificate of Identification)"
+    },
+    { "id": "income-certificate", "name": "Income certificate from the competent authority" },
+    { "id": "class12-marksheet", "name": "Class 12 marks card" },
+    {
+      "id": "bank-aadhaar-seeded",
+      "name": "Bank account in your name, preferably linked with Aadhaar"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Watch for the fresh application notice",
+      "text": "NEC and your state announce the scheme in newspapers and on NSP. Apply in the first year of your course."
+    },
+    {
+      "title": "Apply on NSP",
+      "text": "Fill the form on the National Scholarship Portal (or the NSP / UMANG app) and upload your documents."
+    },
+    {
+      "title": "Two-level verification",
+      "text": "Your institute verifies first, then the nodal officer of your home NE state. Your institute must be registered on NSP."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "Rules for award of NEC Merit Scholarship",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/NEC_1234_G.pdf"
+    },
+    {
+      "title": "NEC Merit Scholarship FAQ",
+      "kind": "faq",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/NEC_1234_F.pdf"
+    }
+  ],
+  "importantDates": [
+    { "label": "Renewal window opens (2026-27)", "date": "2026-07-15" },
+    { "label": "Renewal last date (2026-27)", "date": "2026-12-31" }
+  ],
+  "notes": [
+    "2026-12-05: eligibility, 60% marks, ₹8 lakh income, ₹22,000/yr degree rate, 1,000 degree slots and renewal rules from the NEC rules (in force from 2020-21) linked on NSP.",
+    "The NSP 2026-27 list shows this scheme for RENEWAL only (15-07-2026 to 31-12-2026); fresh applications don't appear to be open this year. closesOn is the renewal deadline. Check NSP for the next fresh window.",
+    "The rate table in the PDF lists ₹22,000 for degree and ₹25,000 on a line that appears to be for PG/professional; ₹22,000 used.",
+    "Genuineness: NEC (DoNER) scheme on NSP since 2020-21; payments by DBT."
+  ]
+}

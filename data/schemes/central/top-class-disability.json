@@ -1,0 +1,118 @@
+{
+  "id": "top-class-disability",
+  "name": "Top Class Education Scholarship for Students with Disabilities",
+  "provider": "Department of Empowerment of Persons with Disabilities (DEPwD), Ministry of Social Justice & Empowerment",
+  "providerType": "central",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "Fees up to ₹1.9 lakh/yr + ₹1,500–3,000/month + ₹45,000 laptop + ₹30,000 assistive devices",
+  "amountMax": 340000,
+  "opensOn": "2026-06-01",
+  "closesOn": "2026-12-31",
+  "mode": "online",
+  "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
+  "sourceUrl": "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A Government of India scholarship for students with a benchmark disability (40% or more) doing a graduate or postgraduate degree or diploma at an institute of excellence notified by DEPwD. 300 slots a year including renewals, 30% for girls.",
+  "benefits": [
+    "Admission and tuition fee reimbursed up to ₹1.90 lakh a year",
+    "Other compulsory fees up to ₹10,000 a year",
+    "One-time ₹45,000 for a computer or laptop in the first year (bill needed)",
+    "One-time ₹30,000 for aids and assistive devices in the first year (bills needed)",
+    "Maintenance: ₹3,000 a month for hostellers, ₹1,500 a month for day scholars",
+    "Reader, escort or helper allowance: ₹2,000 a month; book allowance ₹5,000 a year"
+  ],
+  "eligibilityText": [
+    "Benchmark disability of 40% or more",
+    "Parents' income up to ₹8 lakh a year",
+    "Full-time graduate or postgraduate degree or diploma at an institution notified by DEPwD (not distance, part-time or weekend courses)",
+    "Can be awarded only once",
+    "Not more than two children with disabilities of the same parents"
+  ],
+
+  "rules": [
+    {
+      "field": "disability.has",
+      "op": "isTrue",
+      "hard": true,
+      "label": "Students with a disability"
+    },
+    {
+      "field": "disability.percent",
+      "op": "gte",
+      "value": 40,
+      "hard": true,
+      "label": "Disability of 40% or more"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 800000,
+      "nearMargin": 50000,
+      "label": "Parents' income up to ₹8 lakh a year"
+    },
+    {
+      "field": "hasOtherScholarship",
+      "op": "eq",
+      "value": false,
+      "label": "Not getting another scholarship or stipend"
+    }
+  ],
+  "renewal": {
+    "text": "Renewed every year until the course ends, with good conduct, regular attendance and promotion to the next year."
+  },
+
+  "documents": [
+    {
+      "id": "disability-certificate",
+      "name": "Disability certificate or UDID card",
+      "note": "Showing 40% or more"
+    },
+    { "id": "income-certificate", "name": "Parents' income certificate" },
+    { "id": "fee-receipt", "name": "Tuition fee receipt" },
+    { "id": "marks-cards", "name": "Last exam marks card" },
+    { "id": "bank-aadhaar-seeded", "name": "Bank account in your name, linked with Aadhaar" }
+  ],
+  "steps": [
+    {
+      "title": "Check your institute is notified",
+      "text": "Check the list of premier institutions in Annexure I of the DEPwD guidelines, or ask your institute."
+    },
+    {
+      "title": "Apply on NSP",
+      "text": "Apply on the National Scholarship Portal for 'Scholarship for Top Class Education for Students with Disabilities' and upload your documents."
+    },
+    {
+      "title": "Claim the laptop and device grants",
+      "text": "Keep the bills for your laptop and assistive devices; you need them to be reimbursed."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "DEPwD scholarship guidelines",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf"
+    },
+    {
+      "title": "DEPwD scholarship FAQ",
+      "kind": "faq",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/DEPDFAQ.pdf"
+    }
+  ],
+  "importantDates": [
+    { "label": "Applications open", "date": "2026-06-01" },
+    { "label": "Last date for students", "date": "2026-12-31" }
+  ],
+  "notes": [
+    "2026-12-05: slots (300), income limit, amounts, notified-institution rule and once-only rule from the DEPwD guidelines linked on NSP. Dates from the NSP 2026-27 scheme list.",
+    "Assistive devices grant applies only if you haven't claimed under the ADIP scheme in the last three years.",
+    "UNEXPRESSIBLE: 'notified institute of excellence' can't be a rule.",
+    "amountMax ≈ ₹1.9 lakh fees + ₹10,000 misc + ₹45,000 laptop + ₹30,000 devices + ₹36,000 maintenance + ₹24,000 special allowance + ₹5,000 books."
+  ]
+}

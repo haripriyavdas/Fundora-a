@@ -1,0 +1,85 @@
+{
+  "id": "santoor-womens-scholarship",
+  "name": "Santoor Women's Scholarship",
+  "provider": "Wipro Consumer Care & Lighting and Wipro Cares",
+  "providerType": "private",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["AP", "MH"],
+
+  "amount": "₹30,000 / year for the whole course",
+  "amountMax": 30000,
+  "closesOn": "2026-10-15",
+  "mode": "online",
+  "portal": {
+    "name": "Santoor Women's Scholarship",
+    "url": "https://www.santoorscholarships.com/"
+  },
+  "sourceUrl": "https://www.santoorscholarships.com/",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A scholarship for girls from government schools who are starting an undergraduate degree, to help them continue their education. 1,000 girls a year; in 2026-27 it covers Andhra Pradesh and Maharashtra, with preference for backward districts.",
+  "benefits": [
+    "₹30,000 a year for the full length of your course",
+    "Use it for tuition or other education costs"
+  ],
+  "eligibilityText": [
+    "Girls only",
+    "Passed Class 10 from a local government school and Class 12 from a government school or junior college",
+    "Starting an undergraduate programme in the current year (2026-27 cycle: Class 12 passed in 2025-26)",
+    "This year: students in Andhra Pradesh and Maharashtra"
+  ],
+
+  "rules": [
+    {
+      "field": "gender",
+      "op": "eq",
+      "value": "female",
+      "hard": true,
+      "label": "Girl students"
+    },
+    {
+      "field": "domicileState",
+      "op": "in",
+      "value": ["AP", "MH"],
+      "hard": true,
+      "label": "From Andhra Pradesh or Maharashtra (2026-27 cycle)"
+    },
+    {
+      "field": "yearOfStudy",
+      "op": "eq",
+      "value": 1,
+      "hard": true,
+      "label": "Starting the first year of UG"
+    }
+  ],
+
+  "documents": [
+    {
+      "id": "application-form",
+      "name": "Application form",
+      "note": "English and Hindi PDFs on the scholarship site"
+    },
+    { "id": "marks-cards", "name": "Class 10 and 12 marks cards" },
+    { "id": "admission-proof", "name": "UG admission proof" }
+  ],
+  "steps": [
+    {
+      "title": "Apply online",
+      "text": "Follow the 'Apply' link on the Santoor scholarship site (applications are handled by Buddy4Study for Wipro) and fill the form."
+    },
+    {
+      "title": "Get help",
+      "text": "Call +91 7337835166 (English) or the Hindi/Telugu numbers on the site, or email santoor.scholarship@buddy4study.com."
+    }
+  ],
+  "helpline": { "phone": "+91 7337835166", "email": "santoor.scholarship@buddy4study.com" },
+  "notes": [
+    "2026-12-05: amount, school rules, 1,000 girls, AP and MH coverage, last date (15 Oct 2026) and contacts from santoorscholarships.com.",
+    "The 2026-27 cycle is closed. States change each year; update states and dates when the next cycle is announced.",
+    "UNVERIFIED: income limit and document list aren't on the home page (the application form PDFs weren't read). The documents listed are generic.",
+    "UNEXPRESSIBLE: 'studied in a government school' can't be a rule.",
+    "Genuineness: Wipro's long-running scholarship (since 2016); the provider site links the application page."
+  ]
+}

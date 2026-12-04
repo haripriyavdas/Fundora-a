@@ -1,0 +1,91 @@
+{
+  "id": "ka-bcwd-fee-concession",
+  "name": "Post-Matric Fee Concession for Backward Classes (Karnataka BCWD)",
+  "provider": "Backward Classes Welfare Department, Government of Karnataka",
+  "providerType": "state",
+  "aidType": "feeWaiver",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["KA"],
+
+  "amount": "Tuition, lab, exam, sports and library fees reimbursed",
+  "closesOn": "2026-11-30",
+  "mode": "online",
+  "portal": {
+    "name": "State Scholarship Portal (Post-matric)",
+    "url": "https://ssp.postmatric.karnataka.gov.in/"
+  },
+  "sourceUrl": "https://bcwd.karnataka.gov.in/45/fee-concession/kn",
+  "verifiedOn": "2026-12-05",
+
+  "about": "Karnataka reimburses the college fees of backward-class students on government-quota seats, at actual fees or the government rate, whichever is lower.",
+  "benefits": [
+    "Tuition, mandatory lab, exam, sports and library fees reimbursed (actual fee or government rate, whichever is lower)",
+    "Paid to your Aadhaar-linked bank account"
+  ],
+  "eligibilityText": [
+    "Permanent resident of Karnataka, OBC (Category-1, 2A, 3A or 3B)",
+    "Family income: Category-1 up to ₹2.5 lakh; 2A, 3A, 3B up to ₹1 lakh a year",
+    "Government-quota seats only; not for distance, open university, evening college, management, NRI, COMEDK or private seats",
+    "You can take only one of this or the central post-matric scholarship",
+    "Only two sons per family (no limit for daughters); not for a second course of the same type"
+  ],
+
+  "rules": [
+    {
+      "field": "category",
+      "op": "eq",
+      "value": "OBC",
+      "hard": true,
+      "label": "Backward classes (Category-1, 2A, 3A, 3B)"
+    },
+    {
+      "field": "domicileState",
+      "op": "eq",
+      "value": "KA",
+      "hard": true,
+      "label": "Permanent resident of Karnataka"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 250000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹2.5 lakh (Category-1) or ₹1 lakh (2A, 3A, 3B)"
+    }
+  ],
+
+  "documents": [
+    { "id": "caste-income-certificate", "name": "Caste and income certificate (RD number)" },
+    { "id": "sslc-registration", "name": "SSLC registration number" },
+    { "id": "college-admission-number", "name": "College admission / registration number" },
+    {
+      "id": "counselling-details",
+      "name": "Counselling details",
+      "note": "For professional courses"
+    },
+    { "id": "udid-card", "name": "UDID card", "note": "Only if you have a disability" },
+    { "id": "bank-aadhaar-seeded", "name": "Bank account linked with Aadhaar" }
+  ],
+  "steps": [
+    {
+      "title": "Get your NSP OTR",
+      "text": "OTR on the National Scholarship Portal is mandatory for OBC applicants on SSP."
+    },
+    {
+      "title": "Apply on SSP Post-matric",
+      "text": "Log in to the Karnataka SSP post-matric portal and apply for BCWD fee concession with your RD number and college details."
+    }
+  ],
+  "importantDates": [{ "label": "Last date for 2026-27 (extended)", "date": "2026-11-30" }],
+  "helpline": {
+    "phone": "8050770004",
+    "email": "bcwd.scholarship@karnataka.gov.in",
+    "hours": "10:30 am – 5:30 pm"
+  },
+  "notes": [
+    "2026-12-05: income limits, seat rules, exclusions and documents from the BCWD fee-concession page; last date from the BCWD 2026-27 notice.",
+    "UNEXPRESSIBLE: income limit differs by sub-category; rule uses ₹2.5 lakh (see ka-vidyasiri note).",
+    "UNVERIFIED: marks. This page says 50% (Category-1) / 60% (others); the Vidyasiri page says 55%/65%. No marks rule added."
+  ]
+}
