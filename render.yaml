@@ -1,0 +1,40 @@
+# Render Blueprint: Render → New → Blueprint → pick this repo. See docs/deployment.md.
+# Secrets are `sync: false`: Render asks for them in the dashboard; they never live in git.
+services:
+  - type: web
+    name: fundora
+    runtime: node
+    region: singapore
+    plan: free
+    branch: main
+    autoDeploy: true
+    # --include=dev: NODE_ENV=production would otherwise skip Vite, TypeScript and Husky
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_VERSION
+        value: '20'
+      - key: NODE_ENV
+        value: production
+      - key: VITE_USE_MOCK_DATA
+        value: 'false'
+      - key: EMAIL_PROVIDER
+        value: brevo
+      # APP_URL is optional on Render: the app falls back to RENDER_EXTERNAL_URL
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: FIELD_ENCRYPTION_KEY
+        sync: false
+      - key: EMAIL_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
+      - key: TEAM_INBOX
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: VOYAGE_API_KEY
+        sync: false

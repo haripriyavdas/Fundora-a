@@ -42,6 +42,8 @@ const EnvSchema = z
 
 // Treat empty strings in .env as "not set"
 const raw = Object.fromEntries(Object.entries(process.env).filter(([, v]) => v !== ''))
+// On Render, APP_URL can be left out: Render sets RENDER_EXTERNAL_URL to the service's address
+if (!raw.APP_URL && raw.RENDER_EXTERNAL_URL) raw.APP_URL = raw.RENDER_EXTERNAL_URL
 const parsed = EnvSchema.safeParse(raw)
 
 if (!parsed.success) {

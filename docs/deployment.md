@@ -10,6 +10,8 @@
 
 ## Render web service
 
+`render.yaml` is a Render Blueprint with all of the settings below: Render → **New → Blueprint** → pick the repo, then paste the secret values Render asks for (`sync: false` vars). Secrets never go in git.
+
 - Build command: `npm ci --include=dev && npm run build` (`--include=dev` is needed: with `NODE_ENV=production` set, plain `npm ci` skips Vite, TypeScript and Husky, and the build fails)
 - Start command: `npm start`
 - Health check path: `/api/v1/health`
@@ -22,7 +24,7 @@
 | --- | --- | --- |
 | `NODE_ENV` | ✓ | `development` / `production` / `test` |
 | `PORT` | | `3000` |
-| `APP_URL` | ✓ | `http://localhost:3000`, used in email links |
+| `APP_URL` | ✓ | `http://localhost:3000`, used in email links. Optional on Render: falls back to `RENDER_EXTERNAL_URL`; set it when you add a custom domain |
 | `MONGODB_URI` | ✓ | Atlas connection string including the db name |
 | `JWT_SECRET` | ✓ | 32+ random bytes (`openssl rand -base64 48`) |
 | `FIELD_ENCRYPTION_KEY` | ✓ | 32 bytes base64 (`openssl rand -base64 32`). Losing it makes encrypted fields unreadable, so back it up in a password manager. |
