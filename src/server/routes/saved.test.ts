@@ -1,16 +1,25 @@
 import { readFileSync } from 'node:fs'
 import request from 'supertest'
-import { describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import type { SchemeFile } from '../../shared/schemas/index.js'
 import { Application } from '../models/Application.js'
 import { Notification } from '../models/Notification.js'
 import { Scheme as SchemeModel } from '../models/Scheme.js'
 import { User } from '../models/User.js'
 import { outbox } from '../services/email.js'
-import { reminderSendAt, runReminders } from '../services/reminders.js'
+import { reminderEmails, reminderSendAt, runReminders } from '../services/reminders.js'
 import { registeredAgent, testApp, useTestDb } from '../test/setup.js'
 
 useTestDb()
+
+// Reminder emails are off in the app. Most tests here switch them on so the dormant code stays
+// tested; the "reminder emails off" block checks the real setting.
+beforeEach(() => {
+  reminderEmails.enabled = true
+})
+afterEach(() => {
+  reminderEmails.enabled = false
+})
 
 const example = JSON.parse(readFileSync('data/schemes/_example.json', 'utf8')) as SchemeFile
 
@@ -232,5 +241,39 @@ describe('runReminders', () => {
     expect(counts.renewalsDue).toBe(1)
     expect((await agent.get('/api/v1/saved')).body[0].stage).toBe('renewal_due')
     expect(outbox.map((e) => e.subject)).toContain('Time to renew: Renewable Award')
+  })
+})
+
+describe('reminder emails off (the app setting)', () => {
+  beforeEach(() => {
+    reminderEmails.enabled = false
+  })
+
+  it('saving a scheme creates no reminders', async () => {
+    await seedScheme({ id: 'girls-engineering', closesOn: inDays(30) })
+    const { agent } = await student()
+    expect((await agent.post('/api/v1/saved').send({ schemeId: 'girls-engineering' })).status).toBe(
+      201,
+    )
+    expect(await Notification.countDocuments()).toBe(0)
+  })
+
+  it('the daily job still moves renewals but sends no email', async () => {
+    await seedScheme({
+      id: 'renewable',
+      name: 'Renewable Award',
+      opensOn: '2027-07-01',
+      closesOn: '2027-10-31',
+      renewal: { text: 'Keep 75% attendance.' },
+    })
+    const { agent } = await student()
+    await agent.post('/api/v1/saved').send({ schemeId: 'renewable' })
+    await agent.patch('/api/v1/saved/renewable').send({ stage: 'applied' })
+
+    const counts = await runReminders(reminderSendAt('2027-07-01', 0))
+    expect(counts).toEqual({ renewalsDue: 1, sent: 0, skipped: 0 })
+    expect((await agent.get('/api/v1/saved')).body[0].stage).toBe('renewal_due')
+    expect(outbox).toHaveLength(0)
+    expect(await Notification.countDocuments()).toBe(0)
   })
 })

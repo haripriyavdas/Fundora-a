@@ -9,7 +9,7 @@ As of 2026-11-03. Fundora is one MERN codebase in one folder: a React app, an Ex
 - Scheme database across 19 UG course categories: scholarships, education loans, fee waivers, laptop/book grants, hostel/travel support, exam/coaching support, and schemes for girls, disabled and rural students
 - Eligibility matching with three result states plus `unknown`, each with a reason ("You are ₹30,000 above the income limit")
 - Scheme page: amount, deadline, documents checklist, steps, offline submission details, official documents, last-verified date, official portal link
-- Tracker with three stages (Saved, Applied, Renewal due) and email reminders for deadlines and renewals
+- Tracker with three stages (Saved, Applied, Renewal due). Reminder emails are switched off; email is used only for verification and password reset
 - Trust: verified-source badges, scam warnings, report-wrong-info
 - Guides (NSP registration, Aadhaar–bank seeding, income/caste certificates) and success stories as Markdown
 

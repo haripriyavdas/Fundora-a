@@ -1,15 +1,13 @@
 import { Bookmark } from 'lucide-react'
-import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
 import { todayInIndia } from '@shared/dates'
-import { SAVED_STAGES, type NotificationSettings } from '@shared/schemas'
+import { SAVED_STAGES } from '@shared/schemas'
 import { ApplicationCard } from '@/components/app/ApplicationCard'
 import { EmptyTile } from '@/components/app/EmptyTile'
 import { Alert } from '@/components/ui/Alert'
 import { button } from '@/components/ui/button'
 import { PageHeader } from '@/components/ui/Eyebrow'
-import { getNotificationSettings, updateNotificationSettings } from '@/features/applications/api'
 import { useSaved } from '@/features/applications/store'
 import { useSchemes } from '@/features/schemes/useSchemes'
 
@@ -109,67 +107,6 @@ export default function ApplicationsPage() {
           })}
         </div>
       )}
-
-      <ReminderSettings />
     </div>
-  )
-}
-
-/** Two switches for reminder emails. Saves on change. */
-function ReminderSettings() {
-  const { t } = useTranslation()
-  const [settings, setSettings] = useState<NotificationSettings | null>(null)
-  const [failed, setFailed] = useState(false)
-
-  useEffect(() => {
-    getNotificationSettings().then(setSettings, () => setFailed(true))
-  }, [])
-
-  async function change(key: keyof NotificationSettings, value: boolean) {
-    setFailed(false)
-    try {
-      setSettings(await updateNotificationSettings({ [key]: value }))
-    } catch {
-      setFailed(true)
-    }
-  }
-
-  return (
-    <section
-      aria-labelledby="reminders-heading"
-      className="max-w-xl rounded-2xl border border-line bg-white p-6"
-    >
-      <h2 id="reminders-heading" className="text-xl font-bold">
-        {t('applications.reminders.title')}
-      </h2>
-      <p className="mt-1 text-sm text-muted">{t('applications.reminders.intro')}</p>
-      {settings && (
-        <div className="mt-4 space-y-1">
-          {(['deadlineEmails', 'renewalEmails'] as const).map((key) => (
-            <label key={key} className="flex min-h-11 items-start gap-3 py-2">
-              <input
-                type="checkbox"
-                checked={settings[key]}
-                onChange={(e) => void change(key, e.target.checked)}
-                className="mt-1 size-5 accent-accent"
-              />
-              <span>
-                <span className="block font-semibold text-ink">
-                  {t(`applications.reminders.${key}`)}
-                </span>
-                <span className="block text-sm text-muted">
-                  {t(`applications.reminders.${key}Text`)}
-                </span>
-              </span>
-            </label>
-          ))}
-        </div>
-      )}
-      {failed && (
-        <p role="alert" className="mt-3 text-sm text-not">
-          {t('applications.reminders.error')}
-        </p>
-      )}
-    </section>
   )
 }

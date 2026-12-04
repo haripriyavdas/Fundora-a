@@ -22,10 +22,10 @@ Errors always look like `{ "error": { "code": "VALIDATION_FAILED", "message": "�
 | GET | `/schemes` | public* | `?q=&aidType=&providerType=&group=&state=&openOnly=true&sort=match\|closing\|amount\|name` | `Scheme[]`, each with `match` when logged in, else `match.state = "unknown"`. Sort defaults to `match` when logged in, `closing` otherwise. Bad values → 400 |
 | GET | `/schemes/:id` | public* | — | `Scheme` with `eligibility[]` (rule text + met/notMet/near/unknown) when logged in; 404 for unknown or retired ids |
 | GET | `/saved` | student | — | `SavedScheme[]` |
-| POST | `/saved` | student | `{ schemeId }` | 201 `SavedScheme` (stage `saved`); creates reminder notifications |
+| POST | `/saved` | student | `{ schemeId }` | 201 `SavedScheme` (stage `saved`). Creates reminder notifications only if reminder emails are on (they are off) |
 | PATCH | `/saved/:schemeId` | student | `{ stage: "saved" \| "applied" \| "renewal_due", notes? }` | `SavedScheme` |
 | DELETE | `/saved/:schemeId` | student | — | 204; removes its pending notifications |
-| GET | `/notifications/settings` | student | — | `{ deadlineEmails: boolean, renewalEmails: boolean }` |
+| GET | `/notifications/settings` | student | — | `{ deadlineEmails: boolean, renewalEmails: boolean }` (kept for when reminders return; the UI no longer shows these switches) |
 | PATCH | `/notifications/settings` | student | same | same |
 | POST | `/faq/search` | student | `{ query: string (3–300), category? }` | `{ matched: true, best: { id, question, steps[] }, alternatives: [{ id, question, score }] }` (up to 2), or `{ matched: false, suggestions: [] }` when the best score is under `SEARCH_THRESHOLD`; 503 `SEARCH_UNAVAILABLE` if Voyage or the vector search fails |
 | POST | `/schemes/:id/report` | student | `{ field, message }` | 201; emails the team |

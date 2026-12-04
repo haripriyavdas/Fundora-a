@@ -8,6 +8,12 @@ import { Scheme } from '../models/Scheme.js'
 import { User } from '../models/User.js'
 import { sendDeadlineReminder, sendRenewalReminder } from './email.js'
 
+/**
+ * Reminder emails are switched off (team decision, 2026-12-05). The daily job still runs because it
+ * moves applied schemes to `renewal_due`. Set `enabled` to true to bring reminders back; tests flip it.
+ */
+export const reminderEmails = { enabled: false }
+
 /** Deadline reminders go out this many days before `closesOn`. */
 export const REMINDER_DAYS = [14, 7, 1] as const
 
@@ -31,6 +37,7 @@ export async function ensureDeadlineReminders(
   scheme: { id: string; closesOn?: string | null },
   now: Date,
 ): Promise<void> {
+  if (!reminderEmails.enabled) return
   if (!scheme.closesOn) return // open all year: nothing to remind about
   const closesOn = scheme.closesOn
   const ops = REMINDER_DAYS.map((daysBefore) => ({
@@ -74,6 +81,7 @@ export async function markRenewalsDue(now: Date): Promise<number> {
       )
       if (!res.modifiedCount) continue
       moved++
+      if (!reminderEmails.enabled) continue
       await Notification.updateOne(
         {
           userId: app.userId,
@@ -173,6 +181,7 @@ async function deliver(n: Claimed, now: Date): Promise<boolean> {
  */
 export async function runReminders(now = new Date()) {
   const renewalsDue = await markRenewalsDue(now)
+  if (!reminderEmails.enabled) return { renewalsDue, sent: 0, skipped: 0 }
   await syncDeadlineReminders(now)
 
   let sent = 0

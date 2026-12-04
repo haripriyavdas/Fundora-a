@@ -10,11 +10,11 @@
 
 ## Render web service
 
-- Build command: `npm ci && npm run build`
+- Build command: `npm ci --include=dev && npm run build` (`--include=dev` is needed: with `NODE_ENV=production` set, plain `npm ci` skips Vite, TypeScript and Husky, and the build fails)
 - Start command: `npm start`
 - Health check path: `/api/v1/health`
 - Node 20 (set `engines.node` in `package.json`)
-- Free tier sleeps after inactivity (slow first load, jobs pause). Use the Starter plan, or move jobs to a Render Cron Job, before public launch.
+- Free tier sleeps after inactivity (slow first load, jobs pause; the daily job only moves applied schemes to `renewal_due` now that reminder emails are off). Use the Starter plan, or move jobs to a Render Cron Job, before public launch.
 
 ## Environment variables
 
@@ -26,7 +26,7 @@
 | `MONGODB_URI` | ✓ | Atlas connection string including the db name |
 | `JWT_SECRET` | ✓ | 32+ random bytes (`openssl rand -base64 48`) |
 | `FIELD_ENCRYPTION_KEY` | ✓ | 32 bytes base64 (`openssl rand -base64 32`). Losing it makes encrypted fields unreadable, so back it up in a password manager. |
-| `EMAIL_PROVIDER` | ✓ | `resend` or `brevo`; `console` (local dev only, refused in production) prints emails and their links to the terminal |
+| `EMAIL_PROVIDER` | ✓ | still required for verification and password-reset emails (reminder emails are off). `resend` or `brevo`; `console` (local dev only, refused in production) prints emails and their links to the terminal |
 | `EMAIL_API_KEY` | ✓* | provider key (*not needed with `console`) |
 | `EMAIL_FROM` | ✓ | `Fundora <hello@yourdomain>` |
 | `TEAM_INBOX` | ✓ | where reports and link-check emails go |

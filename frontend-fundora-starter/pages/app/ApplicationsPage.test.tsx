@@ -18,8 +18,6 @@ vi.mock('@/features/applications/api', () => ({
   saveScheme: vi.fn(),
   updateSaved: vi.fn(),
   removeSaved: vi.fn(),
-  getNotificationSettings: vi.fn(),
-  updateNotificationSettings: vi.fn(),
 }))
 
 const api = vi.mocked(applicationsApi)
@@ -67,7 +65,6 @@ async function openAs(items: SavedScheme[]) {
 
 beforeEach(() => {
   vi.mocked(getSchemes).mockResolvedValue([award])
-  api.getNotificationSettings.mockResolvedValue({ deadlineEmails: true, renewalEmails: true })
 })
 afterEach(() => {
   cleanup()
@@ -81,8 +78,8 @@ describe('ApplicationsPage', () => {
     expect(within(saved).getByRole('link', { name: 'Girls Award' })).toBeTruthy()
     expect(screen.getByRole('region', { name: /^Applied/ })).toBeTruthy()
     expect(screen.getByRole('region', { name: /^Renewal due/ })).toBeTruthy()
-    // Columns plus the reminders card, nothing else
-    expect(screen.getAllByRole('region')).toHaveLength(4)
+    // The three columns, nothing else
+    expect(screen.getAllByRole('region')).toHaveLength(3)
   })
 
   it('moves a scheme with the stage menu', async () => {
@@ -107,14 +104,5 @@ describe('ApplicationsPage', () => {
     await openAs([])
     expect(await screen.findByText('Save a scheme')).toBeTruthy()
     expect(screen.getByRole('link', { name: 'See my matches' })).toBeTruthy()
-  })
-
-  it('turns reminder emails off', async () => {
-    const user = await openAs([savedAward])
-    api.updateNotificationSettings.mockResolvedValue({ deadlineEmails: false, renewalEmails: true })
-    const box = await screen.findByRole('checkbox', { name: /Deadline reminders/ })
-    await user.click(box)
-    expect(api.updateNotificationSettings).toHaveBeenCalledWith({ deadlineEmails: false })
-    expect((box as HTMLInputElement).checked).toBe(false)
   })
 })

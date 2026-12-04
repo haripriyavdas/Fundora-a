@@ -47,8 +47,10 @@ In production: `express.static('dist/client')` and send `index.html` for any non
 
 | Job | When (IST) | Does |
 | --- | --- | --- |
-| `reminders` | daily 08:00 | Sends due notifications (14, 7, 1 days before `closesOn` for saved schemes; renewal reminders), marks `sentAt` |
+| `reminders` | daily 08:00 | Moves applied schemes to `renewal_due`. **Reminder emails are switched off** (see below) |
 | `linkCheck` | Monday 03:00 | HEAD/GET every active `portal.url` and `sourceUrl`; emails the team a list of failures |
+
+**Reminder emails are off (team decision, 2026-12-05).** `reminderEmails.enabled` in `services/reminders.ts` is `false`, so saving a scheme creates no notifications and the job only does step (1) below, without adding a renewal reminder. Email is still used for verification and password reset. Set the flag to `true` to bring reminders back; the code and its tests are kept.
 
 `jobs/reminders.ts` schedules `services/reminders.ts` `runReminders()` with node-cron (`0 8 * * *`, `Asia/Kolkata`); `index.ts` starts it unless `NODE_ENV=test`. Each run: (1) moves `applied` schemes that have a `renewal` and whose `opensOn` is after the student applied to `renewal_due` and adds a renewal reminder; (2) re-creates deadline reminders for tracked schemes, so a changed `closesOn` is picked up; (3) claims each due notification by setting `sentAt`, then emails it only if the student is verified, has that email type on, the scheme is still active and in a fitting stage (`saved`/`renewal_due` for deadlines), the reminder matches the current `closesOn`, and it's under 36 hours late. Otherwise it's marked `skipped`. Logs counts only, never emails or profile data.
 
@@ -60,7 +62,7 @@ Jobs must be safe to run twice (check `sentAt` before sending). On Render's free
 - **Login:** verify password → set cookie `fundora_session` (JWT `{ sub: userId }`, 7 days, httpOnly, Secure in prod, SameSite=Lax).
 - **Google (optional, on when `GOOGLE_CLIENT_ID` is set):** Google's button (Google Identity Services, `lib/googleAuth.ts`) gives the client an ID token → `POST /auth/google` → `services/google.ts` verifies it with google-auth-library (signature, expiry, audience = `GOOGLE_CLIENT_ID`) → **refused unless Google says `email_verified`** → find the user by `googleId`; else link to the account with the same email (sets `googleId`, `verified: true`); else create one, which needs `consent: true` (the signup page's privacy box, so the login page can't create accounts) → set the cookie. Only `googleId` and `email` are stored: no Google token, name or picture. No client secret is needed.
 - **Reset:** `POST /auth/forgot` always returns 200 (doesn't reveal whether an email exists) → emailed token valid 1 h → `POST /auth/reset`.
-- Unverified users can log in and build a profile but get a banner; reminder emails are only sent to verified users.
+- Unverified users can log in and build a profile but get a banner; password reset still works for them.
 
 ## Logging
 

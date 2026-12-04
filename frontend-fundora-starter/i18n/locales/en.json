@@ -111,7 +111,7 @@
     "requestNewLink": "Request a new link",
     "verifyTitle": "Confirming your email",
     "verifyWorking": "Checking your link…",
-    "verifyDone": "Your email is confirmed. You'll now get deadline reminders.",
+    "verifyDone": "Your email is confirmed.",
     "verifyFailed": "This link is invalid or has expired.",
     "verifyResendHint": "Log in and use “Resend email” on your dashboard to get a new link.",
     "goToDashboard": "Go to my dashboard",
@@ -135,7 +135,7 @@
     }
   },
   "app": {
-    "verifyBanner": "Please confirm your email ({{email}}) to get deadline reminders.",
+    "verifyBanner": "Please confirm your email ({{email}}) so you can reset your password if you forget it.",
     "resend": "Resend email",
     "resending": "Sending…",
     "resent": "Sent! Check your inbox and spam folder.",
@@ -356,7 +356,7 @@
     "verifyNote": "Always check the details on the official site before you apply.",
     "onThisPage": "On this page",
     "save": "Save to my applications",
-    "saveNote": "We’ll email you 14, 7 and 1 days before it closes.",
+    "saveNote": "Track it in My applications and check the deadline there.",
     "saveError": "We couldn’t save this. Please try again.",
     "savedAs": "In my applications: {{stage}}",
     "openTracker": "Open my applications",
@@ -640,15 +640,6 @@
     "openPortal": "Official portal",
     "remove": "Remove",
     "removeFrom": "Remove {{name}} from my applications",
-    "actionError": "That didn’t work. Please try again.",
-    "reminders": {
-      "title": "Email reminders",
-      "intro": "Sent to your verified email at 8 am. We never share your email.",
-      "deadlineEmails": "Deadline reminders",
-      "deadlineEmailsText": "14, 7 and 1 days before a saved scheme closes.",
-      "renewalEmails": "Renewal reminders",
-      "renewalEmailsText": "When a scheme you applied for opens again for renewal.",
-      "error": "We couldn’t save your choice. Please try again."
-    }
+    "actionError": "That didn’t work. Please try again."
   }
 }
