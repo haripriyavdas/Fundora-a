@@ -1,0 +1,107 @@
+{
+  "id": "mh-post-matric-obc",
+  "name": "Post-Matric Scholarship for OBC Students, Maharashtra",
+  "provider": "VJNT, OBC and SBC Welfare Department, Government of Maharashtra",
+  "providerType": "state",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["MH"],
+
+  "amount": "Tuition and exam fees + ₹90–425 / month maintenance",
+  "mode": "online",
+  "portal": { "name": "MahaDBT 2.0", "url": "https://mahadbt2.maharashtra.gov.in/" },
+  "sourceUrl": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AB02E984835E89FEFDB316E301CE6A991F41C5D42B01A7D7E",
+  "verifiedOn": "2026-12-05",
+
+  "about": "Maharashtra's post-matric scholarship for OBC students from families earning up to ₹2.5 lakh a year. It pays tuition and exam fees and a monthly maintenance allowance.",
+  "benefits": [
+    "Tuition and exam fees: 100% at government and aided institutions, 50% at unaided institutions (professional courses)",
+    "Maintenance a month (hosteller / day scholar): Group A ₹425 / ₹190, Groups B–C ₹290 / ₹190, Group D ₹230 / ₹120, Group E ₹150 / ₹90",
+    "Girls get 100% of the benefit (GR dated 8 July 2024)"
+  ],
+  "eligibilityText": [
+    "OBC student, resident of Maharashtra",
+    "Parents' or guardian's income up to ₹2.5 lakh a year",
+    "Government-approved post-matric course; professional courses need admission through the CAP round",
+    "Only two sons of the same parents (no limit for daughters)",
+    "75% attendance required; no other scholarship or stipend at the same time"
+  ],
+
+  "rules": [
+    {
+      "field": "category",
+      "op": "eq",
+      "value": "OBC",
+      "hard": true,
+      "label": "OBC students"
+    },
+    {
+      "field": "domicileState",
+      "op": "eq",
+      "value": "MH",
+      "hard": true,
+      "label": "Resident of Maharashtra"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 250000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹2.5 lakh a year"
+    },
+    {
+      "field": "attendancePercent",
+      "op": "gte",
+      "value": 75,
+      "nearMargin": 5,
+      "label": "At least 75% attendance"
+    },
+    {
+      "field": "hasOtherScholarship",
+      "op": "eq",
+      "value": false,
+      "label": "Not getting another scholarship or stipend"
+    }
+  ],
+  "renewal": {
+    "text": "Renew every year on MahaDBT. No reimbursement for a year you fail.",
+    "minAttendancePercent": 75
+  },
+
+  "documents": [
+    {
+      "id": "caste-certificate",
+      "name": "Caste certificate",
+      "note": "Issued by the Government of Maharashtra"
+    },
+    { "id": "income-certificate", "name": "Income certificate or declaration" },
+    {
+      "id": "caste-validity-certificate",
+      "name": "Caste validity certificate",
+      "note": "Mandatory for professional courses"
+    },
+    { "id": "marks-cards", "name": "SSC or HSC marks sheet" },
+    { "id": "gap-certificate", "name": "Gap certificate", "note": "Only if you had a gap" },
+    { "id": "ration-card", "name": "Ration card" },
+    { "id": "leaving-certificate", "name": "Leaving certificate" },
+    {
+      "id": "children-declaration",
+      "name": "Parents' declaration on number of beneficiary children"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Register on MahaDBT 2.0",
+      "text": "2026-27 applications (fresh and renewal) are accepted only on MahaDBT 2.0."
+    },
+    {
+      "title": "Apply under VJNT, OBC and SBC Welfare",
+      "text": "Choose 'Post Matric Scholarship to OBC Students' and upload your documents."
+    }
+  ],
+  "notes": [
+    "2026-12-05: eligibility, maintenance rates and documents from the MahaDBT scheme page. VJNT and SBC students have separate schemes on MahaDBT (not read).",
+    "closesOn left out: no 2026-27 dates on the scheme page."
+  ]
+}

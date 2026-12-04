@@ -1,0 +1,87 @@
+{
+  "id": "mh-freeship-sc",
+  "name": "Post-Matric Tuition Fee and Examination Fee (Freeship) for SC Students, Maharashtra",
+  "provider": "Social Justice and Special Assistance Department, Government of Maharashtra",
+  "providerType": "state",
+  "aidType": "feeWaiver",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["MH"],
+
+  "amount": "Tuition, exam and compulsory fees paid",
+  "mode": "online",
+  "portal": { "name": "MahaDBT 2.0", "url": "https://mahadbt2.maharashtra.gov.in/" },
+  "sourceUrl": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AE0CB048159E784170A4F3BD768B3A64E4772B0EF7B9990B2",
+  "verifiedOn": "2026-12-05",
+
+  "about": "For Scheduled Caste and Neo-Buddhist students in Maharashtra whose family income is above ₹2.5 lakh, so they can't get the Post-Matric Scholarship. The state pays your tuition, exam and compulsory fees.",
+  "benefits": ["Tuition fee, exam fee and other compulsory fees paid"],
+  "eligibilityText": [
+    "Scheduled Caste or Neo-Buddhist student, resident of Maharashtra",
+    "Family income above ₹2.5 lakh a year (no upper limit)",
+    "Studying at a government-recognised institute in Maharashtra; professional courses need admission through the CAP round",
+    "Only one failure allowed over the whole course"
+  ],
+
+  "rules": [
+    {
+      "field": "category",
+      "op": "eq",
+      "value": "SC",
+      "hard": true,
+      "label": "Scheduled Caste or Neo-Buddhist students"
+    },
+    {
+      "field": "domicileState",
+      "op": "eq",
+      "value": "MH",
+      "hard": true,
+      "label": "Resident of Maharashtra"
+    },
+    {
+      "field": "institutionState",
+      "op": "eq",
+      "value": "MH",
+      "hard": true,
+      "label": "Institute in Maharashtra"
+    },
+    {
+      "field": "familyIncome",
+      "op": "gte",
+      "value": 250001,
+      "label": "Family income above ₹2.5 lakh a year"
+    }
+  ],
+
+  "documents": [
+    { "id": "income-certificate", "name": "Income certificate", "note": "From the Tahsildar" },
+    { "id": "caste-certificate", "name": "Caste certificate" },
+    { "id": "caste-validity-certificate", "name": "Caste validity certificate" },
+    { "id": "marks-cards", "name": "Last exam, SSC and HSC marks sheets" },
+    {
+      "id": "cap-allotment-letter",
+      "name": "CAP allotment letter",
+      "note": "For professional courses"
+    },
+    {
+      "id": "father-death-certificate",
+      "name": "Father's death certificate",
+      "note": "Only if applicable"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Register on MahaDBT 2.0",
+      "text": "2026-27 applications (fresh and renewal) are accepted only on MahaDBT 2.0."
+    },
+    {
+      "title": "Apply for Freeship",
+      "text": "Choose 'Post Matric Tuition Fee and Examination Fee (Freeship)' under the Social Justice and Special Assistance Department and upload your documents."
+    }
+  ],
+  "notes": [
+    "2026-12-05: eligibility and documents from the MahaDBT scheme information page. No amounts are stated; fees are paid as charged.",
+    "The income rule is 'above ₹2.5 lakh', so it uses gte 250001 with no nearMargin (this is a floor, not a ceiling).",
+    "closesOn left out: no 2026-27 dates on the scheme page."
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "mh-post-matric-sc",
+  "name": "Government of India Post-Matric Scholarship for SC Students (Maharashtra)",
+  "provider": "Social Justice and Special Assistance Department, Government of Maharashtra",
+  "providerType": "state",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["MH"],
+
+  "amount": "Full fees + ₹230–1,200 / month maintenance for 10 months",
+  "mode": "online",
+  "portal": { "name": "MahaDBT 2.0", "url": "https://mahadbt2.maharashtra.gov.in/" },
+  "sourceUrl": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51ACE99921E698B1EE85995B38445F14746E1B0DD7E66FFF88B",
+  "verifiedOn": "2026-12-05",
+
+  "about": "The centrally funded Post-Matric Scholarship for Scheduled Caste and Nav-Bouddha students, run in Maharashtra through MahaDBT. It pays your compulsory fees and a monthly maintenance allowance.",
+  "benefits": [
+    "Tuition, exam and other compulsory fees paid",
+    "Maintenance for up to 10 months: hostellers ₹1,200 / ₹820 / ₹570 / ₹380 a month (Groups I–IV)",
+    "Day scholars ₹550 / ₹530 / ₹300 / ₹230 a month (Groups I–IV)",
+    "Extra allowances for students with disabilities, as per the GR"
+  ],
+  "eligibilityText": [
+    "Scheduled Caste or Nav-Bouddha student, resident of Maharashtra",
+    "Parents' or guardian's income up to ₹2.5 lakh a year",
+    "Passed Class 10 (SSC) or equivalent",
+    "Up to 2 professional courses allowed",
+    "If you fail once, exam fee and allowance are still paid; a second failure in the same class stops the allowance"
+  ],
+
+  "rules": [
+    {
+      "field": "category",
+      "op": "eq",
+      "value": "SC",
+      "hard": true,
+      "label": "Scheduled Caste or Nav-Bouddha students"
+    },
+    {
+      "field": "domicileState",
+      "op": "eq",
+      "value": "MH",
+      "hard": true,
+      "label": "Resident of Maharashtra"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 250000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹2.5 lakh a year"
+    }
+  ],
+  "renewal": {
+    "text": "Renew every year on MahaDBT. A second failure in the same class stops the allowance."
+  },
+
+  "documents": [
+    { "id": "income-certificate", "name": "Income certificate", "note": "From the Tahsildar" },
+    { "id": "caste-certificate", "name": "Caste certificate" },
+    { "id": "marks-cards", "name": "Last exam, SSC and HSC marks sheets" },
+    {
+      "id": "gap-certificate",
+      "name": "Gap certificate and self-declaration",
+      "note": "Only if you had a gap"
+    },
+    {
+      "id": "hostel-certificate",
+      "name": "Hostel certificate",
+      "note": "Only if you stay in a hostel"
+    },
+    {
+      "id": "husband-income-certificate",
+      "name": "Husband's income certificate",
+      "note": "Only for married girls"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Register on MahaDBT 2.0",
+      "text": "Applications for 2026-27 (fresh and renewal) are accepted only on MahaDBT 2.0. Register with your details as on your documents."
+    },
+    {
+      "title": "Apply under Social Justice",
+      "text": "Choose 'Government of India Post-Matric Scholarship' under the Social Justice and Special Assistance Department and upload your documents."
+    },
+    {
+      "title": "College verification",
+      "text": "Your college verifies the application online. Follow up with the scholarship desk."
+    }
+  ],
+  "notes": [
+    "2026-12-05: eligibility, maintenance rates and documents from the MahaDBT scheme information page. That page says 2026-27 applications are only on MahaDBT 2.0 (https://mahadbt2.maharashtra.gov.in/), which we did not open.",
+    "closesOn left out: no 2026-27 dates were shown on the scheme page.",
+    "Students with income above ₹2.5 lakh should see mh-freeship-sc.",
+    "Genuineness: the central PMS-SC scheme, run by the state through the official MahaDBT DBT portal."
+  ]
+}

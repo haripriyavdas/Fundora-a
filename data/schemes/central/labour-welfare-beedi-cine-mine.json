@@ -1,0 +1,93 @@
+{
+  "id": "labour-welfare-beedi-cine-mine",
+  "name": "Financial Assistance for Education of Wards of Beedi, Cine, IOMC and LSDM Workers (Post-Matric)",
+  "provider": "Labour Welfare Organisation, Ministry of Labour & Employment",
+  "providerType": "central",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "₹6,000 / year (degree) or ₹25,000 / year (professional courses)",
+  "amountMax": 25000,
+  "opensOn": "2026-06-01",
+  "closesOn": "2026-12-31",
+  "mode": "online",
+  "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
+  "sourceUrl": "https://scholarships.gov.in/public/FAQ/MinistryofLabour_FAQ.pdf",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A Ministry of Labour scholarship for children of beedi workers, cine workers, and workers in iron ore, manganese ore, chrome ore, limestone and dolomite mines. Paid every year according to the level of study.",
+  "benefits": [
+    "Degree courses (including B.Sc Agriculture): ₹6,000 a year",
+    "Professional courses (such as engineering and medicine): ₹25,000 a year",
+    "Paid through the Aadhaar Payment Bridge to your Aadhaar-linked bank account"
+  ],
+  "eligibilityText": [
+    "A parent is a beedi, cine, or iron/manganese/chrome ore or limestone/dolomite mine worker with at least six months of service (contract and home-based workers included)",
+    "Family income: beedi workers up to ₹10,000 a month; cine workers up to ₹8,000 a month (or ₹1 lakh if paid as a lump sum); mine workers in manual, skilled or clerical jobs regardless of wages",
+    "Passed the last exam in the first attempt (students promoted to the next class are also eligible)",
+    "Regular admission in a recognised institution; correspondence courses not eligible"
+  ],
+
+  "rules": [
+    {
+      "field": "parentOccupation",
+      "op": "eq",
+      "value": "beedi-cine-mine-worker",
+      "hard": true,
+      "label": "Parent is a beedi, cine or mine worker"
+    }
+  ],
+  "renewal": {
+    "text": "Apply again every year on NSP with the same name, gender and date of birth, and link your renewal application ID. It is cancelled if you discontinue, change course or institution without approval, or your parent stops being a beedi, mine or cine worker."
+  },
+
+  "documents": [
+    {
+      "id": "worker-id-card",
+      "name": "Worker's identity card",
+      "note": "Form B register number for mine workers"
+    },
+    { "id": "income-certificate", "name": "Income certificate from the revenue authority" },
+    { "id": "bank-aadhaar-seeded", "name": "Aadhaar linked to one bank account (for APB payment)" }
+  ],
+  "steps": [
+    {
+      "title": "Register on NSP",
+      "text": "Do One-Time Registration (OTR) on the National Scholarship Portal to get your OTR ID."
+    },
+    {
+      "title": "Apply under the Labour Welfare scheme",
+      "text": "Choose 'Financial Assistance for Education to the Wards of Beedi/Cine/IOMC/LSDM - Post Matric' and upload the worker ID card and income certificate."
+    },
+    {
+      "title": "Get help from your region",
+      "text": "Contact the Welfare Commissioner for your region (the list of State Nodal Officers is in the FAQ PDF), for example 080-23471406 for Karnataka."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "Labour Welfare Scheme (Education) FAQ",
+      "kind": "faq",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/FAQ/MinistryofLabour_FAQ.pdf"
+    },
+    {
+      "title": "Ministry of Labour scholarship guidelines",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/Labour_Ministry_Guidelines_of_scholarhsips%20schemes.pdf"
+    }
+  ],
+  "importantDates": [
+    { "label": "Applications open", "date": "2026-06-01" },
+    { "label": "Last date for students", "date": "2026-12-31" }
+  ],
+  "notes": [
+    "2026-12-05: eligibility, income limits, amounts, documents and renewal steps from the Ministry of Labour FAQ on NSP. Dates from the NSP 2026-27 scheme list. The guidelines PDF wouldn't extract as text.",
+    "UNEXPRESSIBLE: the income limit differs by worker type (beedi ₹10,000/month, cine ₹8,000/month, most mine workers no limit), so no income rule is added.",
+    "The FAQ's answer on holding another scholarship is garbled in the PDF; check before applying if you have another scholarship.",
+    "Genuineness: Ministry of Labour scheme on NSP; payment via Aadhaar Payment Bridge."
+  ]
+}

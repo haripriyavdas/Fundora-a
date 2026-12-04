@@ -1,0 +1,86 @@
+{
+  "id": "mh-panjabrao-deshmukh-hostel-medical",
+  "name": "Dr. Panjabrao Deshmukh Hostel Maintenance Allowance (Medical Education)",
+  "provider": "Directorate of Medical Education and Research, Government of Maharashtra",
+  "providerType": "state",
+  "aidType": "hostel",
+  "level": "UG",
+  "courses": ["medicine", "dental", "nursing", "paramedical"],
+  "states": ["MH"],
+
+  "amount": "₹2,000–₹30,000 / year hostel allowance",
+  "amountMax": 30000,
+  "mode": "online",
+  "portal": { "name": "MahaDBT 2.0", "url": "https://mahadbt2.maharashtra.gov.in/" },
+  "sourceUrl": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A154AF155ACB2A8B2FDDAB7A49A24E2B13EFE22C60B340852",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A hostel allowance from Maharashtra for open-category and SEBC students in medical and allied courses who live in a hostel in the state. Children of registered labourers and small landholding farmers get a much larger amount.",
+  "benefits": [
+    "Children of registered labourers or small landholding farmers: ₹30,000 a year in Mumbai, Pune, Nagpur or Aurangabad; ₹20,000 elsewhere",
+    "Other eligible students: ₹3,000 a year in those four cities; ₹2,000 elsewhere"
+  ],
+  "eligibilityText": [
+    "MBBS, BDS, BAMS, BHMS, BUMS, BPTh, BOTh, B.Sc Nursing, BP&O or BASLP at a government-aided, corporation or private unaided college",
+    "Open (general) or SEBC category",
+    "Family income up to ₹8 lakh a year",
+    "Hostel in Maharashtra",
+    "Not for management-quota or institute-level admissions"
+  ],
+
+  "rules": [
+    {
+      "field": "domicileState",
+      "op": "eq",
+      "value": "MH",
+      "hard": true,
+      "label": "Maharashtra domicile"
+    },
+    {
+      "field": "category",
+      "op": "in",
+      "value": ["GEN", "EWS"],
+      "hard": true,
+      "label": "Open (general) or SEBC category"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 800000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹8 lakh a year"
+    }
+  ],
+
+  "documents": [
+    { "id": "domicile-certificate", "name": "Domicile certificate" },
+    {
+      "id": "marks-cards",
+      "name": "SSC and HSC marks sheets (new applicants); previous year's marks sheet"
+    },
+    { "id": "income-certificate", "name": "Parents' income certificate" },
+    { "id": "affidavit", "name": "Affidavit" },
+    {
+      "id": "labourer-farmer-proof",
+      "name": "Tahsildar's letter proving registered labourer or small landholding farmer",
+      "note": "Only for the higher allowance"
+    },
+    { "id": "pan-cards", "name": "Father's PAN (student's and mother's PAN optional)" }
+  ],
+  "steps": [
+    {
+      "title": "Register on MahaDBT 2.0",
+      "text": "2026-27 applications (fresh and renewal) are accepted only on MahaDBT 2.0."
+    },
+    {
+      "title": "Apply under Medical Education",
+      "text": "Choose 'Dr. Panjabrao Deshmukh Vastigruh Nirvah Bhatta' under the Directorate of Medical Education and Research and upload your documents."
+    }
+  ],
+  "notes": [
+    "2026-12-05: courses, amounts, category and documents from the MahaDBT scheme page (DMER version). Other departments (Higher Education, Technical Education, Agriculture) run their own versions; not read.",
+    "UNVERIFIED: the page gives ₹8 lakh as the income limit but also mentions 'less than 1,00,000' next to the ₹3,000/₹2,000 rate. Check the GR.",
+    "UNEXPRESSIBLE: parent being a registered labourer or small landholding farmer decides the amount; parentOccupation can't capture 'registered' or land size. SEBC isn't in the profile's category list.",
+    "closesOn left out: no 2026-27 dates on the scheme page."
+  ]
+}

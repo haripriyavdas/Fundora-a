@@ -1,0 +1,93 @@
+{
+  "id": "mh-rajarshi-shahu-fee-reimbursement",
+  "name": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojana (EBC fee reimbursement)",
+  "provider": "Directorate of Higher Education, Government of Maharashtra",
+  "providerType": "state",
+  "aidType": "feeWaiver",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["MH"],
+
+  "amount": "50% or 100% of tuition and exam fees",
+  "mode": "online",
+  "portal": { "name": "MahaDBT 2.0", "url": "https://mahadbt2.maharashtra.gov.in/" },
+  "sourceUrl": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AA86467549C6E0CFFDFD61E992C8610ED352EC9DEF886C9CD",
+  "verifiedOn": "2026-12-05",
+
+  "about": "Maharashtra's fee reimbursement for open-category (general) and SEBC students from families earning up to ₹8 lakh a year. Girls get 100% of tuition in most cases; boys get 50% or 100% depending on income, course and college type.",
+  "benefits": [
+    "Income up to ₹2.5 lakh: girls 100% in professional courses; boys 100% at government/aided colleges, 50% at unaided colleges",
+    "Income ₹2.5–8 lakh: girls 100% in professional courses; boys 50%",
+    "Non-professional courses (income up to ₹8 lakh): girls 100% everywhere; boys 100% at government, aided and unaided colleges",
+    "Exam fee: girls 100%; boys 50% (professional) or 100% (non-professional)"
+  ],
+  "eligibilityText": [
+    "Maharashtra domicile",
+    "Admitted in the general (open) or SEBC category",
+    "Family income up to ₹8 lakh a year",
+    "Only the first two children of a family; no other scholarship or stipend at the same time",
+    "No gap of 2 years during the course; must attempt every exam; not for distance, virtual or part-time courses"
+  ],
+
+  "rules": [
+    {
+      "field": "domicileState",
+      "op": "eq",
+      "value": "MH",
+      "hard": true,
+      "label": "Maharashtra domicile"
+    },
+    {
+      "field": "category",
+      "op": "in",
+      "value": ["GEN", "EWS"],
+      "hard": true,
+      "label": "Open (general) category or SEBC admission"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 800000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹8 lakh a year"
+    },
+    {
+      "field": "hasOtherScholarship",
+      "op": "eq",
+      "value": false,
+      "label": "Not getting any other scholarship or stipend"
+    }
+  ],
+  "renewal": {
+    "text": "Students who got it last year can renew; the renewal application ID must be in the list published on www.dhepune.gov.in."
+  },
+
+  "documents": [
+    { "id": "domicile-certificate", "name": "Domicile certificate" },
+    { "id": "income-certificate", "name": "Previous year's income certificate" },
+    {
+      "id": "cap-documents",
+      "name": "CAP documents",
+      "note": "Only for B.Ed, Law, B.P.Ed and M.P.Ed"
+    },
+    { "id": "gap-certificate", "name": "Gap document", "note": "Only if you had a gap" },
+    { "id": "two-children-declaration", "name": "Family declaration about two children" },
+    { "id": "attendance-certificate", "name": "Attendance certificate" },
+    { "id": "marks-cards", "name": "Previous year's marks sheet" }
+  ],
+  "steps": [
+    {
+      "title": "Register on MahaDBT 2.0",
+      "text": "2026-27 applications (fresh and renewal) are accepted only on MahaDBT 2.0."
+    },
+    {
+      "title": "Apply under Higher Education",
+      "text": "Choose 'Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Scheme' under the department that runs your course (Higher Education, Technical Education, Medical Education or Agriculture) and upload your documents."
+    }
+  ],
+  "notes": [
+    "2026-12-05: eligibility and fee percentages from the MahaDBT scheme page for the Directorate of Higher Education version (GRs of 7.10.2017, 31.3.2018, 07.08.2018, 11.07.2019). Technical, medical and agriculture departments run their own versions with the same name on MahaDBT; those pages weren't read.",
+    "UNEXPRESSIBLE: the profile has no SEBC category. SEBC students who recorded themselves as OBC will see 'not eligible' and should read eligibilityText. EWS is included because EWS students are admitted in the open category.",
+    "closesOn left out: no 2026-27 dates on the scheme page."
+  ]
+}

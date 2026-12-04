@@ -1,0 +1,108 @@
+{
+  "id": "pm-vidyalaxmi",
+  "name": "PM-Vidyalaxmi Education Loan with 3% Interest Subvention",
+  "provider": "Department of Higher Education, Ministry of Education",
+  "providerType": "central",
+  "aidType": "loan",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "Collateral-free loan + 3% interest subvention on up to ₹10 lakh",
+  "closesOn": null,
+  "mode": "online",
+  "portal": { "name": "PM-Vidyalaxmi portal", "url": "https://pmvidyalaxmi.co.in" },
+  "sourceUrl": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf",
+  "verifiedOn": "2026-12-04",
+
+  "about": "A Ministry of Education scheme that gives collateral-free, guarantor-free education loans to students who got a merit-based admission to one of about 1,425 designated top institutions (QHEIs, chosen by NIRF ranking). Students with family income up to ₹8 lakh also get 3% interest subvention during the moratorium.",
+  "benefits": [
+    "Education loan with no collateral and no guarantor, at a rate capped at the bank's EBLR + 0.5%",
+    "No upper limit on the loan: it covers course fees, hostel and mess, a reasonable laptop and living costs",
+    "3% interest subvention on up to ₹10 lakh of the loan during the course period plus one year, if family income is up to ₹8 lakh",
+    "Repay over up to 15 years after the moratorium; interest paid qualifies for tax benefit under Section 80E"
+  ],
+  "eligibilityText": [
+    "Merit-based admission (through a competitive exam) to a designated Quality Higher Education Institution on the PM-Vidyalaxmi list",
+    "Management quota and NRI quota admissions are not covered",
+    "The loan is open to all income groups; the 3% interest subvention needs family income up to ₹8 lakh a year",
+    "You can't get the interest subvention if you already get another central or state scholarship, interest subvention or fee reimbursement",
+    "Up to 1 lakh new students get the interest subvention each year"
+  ],
+
+  "rules": [
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 800000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹8 lakh a year (for the 3% interest subvention)"
+    },
+    {
+      "field": "hasOtherScholarship",
+      "op": "eq",
+      "value": false,
+      "label": "Not getting another government scholarship, interest subvention or fee reimbursement"
+    }
+  ],
+
+  "documents": [
+    {
+      "id": "admission-proof",
+      "name": "Admission proof",
+      "note": "Offer letter or entrance exam result"
+    },
+    { "id": "marks-cards", "name": "Academic records and marks cards" },
+    {
+      "id": "cost-of-study",
+      "name": "Cost-of-study statement from your institution"
+    },
+    {
+      "id": "income-certificate",
+      "name": "Family income certificate",
+      "note": "From the State Government's authorised authority; needed for the interest subvention"
+    },
+    { "id": "kyc", "name": "PAN, Aadhaar and address proof" },
+    { "id": "photos", "name": "Two passport-size photos" }
+  ],
+  "steps": [
+    {
+      "title": "Check your institution is on the list",
+      "text": "Only admissions to the designated institutions (QHEIs) qualify. Check the list on the PM-Vidyalaxmi portal."
+    },
+    {
+      "title": "Register on PM-Vidyalaxmi",
+      "text": "Register on the portal with Aadhaar and fill the common education loan application."
+    },
+    {
+      "title": "Choose up to three banks",
+      "text": "Pick up to three banks. Track the sanction and disbursement on the portal."
+    },
+    {
+      "title": "Claim the interest subvention",
+      "text": "After the loan is disbursed, apply for interest subvention on the portal. It is credited to your PM-Vidyalaxmi Digital Rupee wallet and then moved to your loan account."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "PM Vidyalaxmi Scheme backgrounder (PIB, 29 July 2026)",
+      "kind": "factsheet",
+      "format": "pdf",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf",
+      "publishedOn": "2026-07-29"
+    },
+    {
+      "title": "PM Vidyalaxmi Scheme guidelines",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://education.gov.in/sites/upload_files/mhrd/files/document-reports/PM_Vidyalaxmi_Scheme_Guidelines.pdf"
+    }
+  ],
+  "notes": [
+    "2026-12-04: facts from the PIB backgrounder of 29 July 2026; documents from Canara Bank's PM-Vidyalaxmi page (a participating bank). The guidelines PDF on education.gov.in refused our fetch (403) and was not read.",
+    "closesOn null: loans can be applied for any time. The portal (checked 2026-12-04) says the interest subvention claim window for FY 2025-26 is 01-09-2026 to 31-12-2026.",
+    "UNEXPRESSIBLE: 'merit admission to a designated QHEI' can't be a rule (no institution field). It's in eligibilityText and step 1.",
+    "Genuineness: PIB reports 1,10,667 PM-Vidyalaxmi applications, 70,852 sanctioned and 67,728 disbursed in FY 2025-26.",
+    "Students with income up to ₹4.5 lakh on technical/professional courses get full subvention under PM-USP CSIS instead (see pm-usp-csis.json)."
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "pm-yasasvi-top-class-college",
+  "name": "PM YASASVI Top Class Education in College for OBC, EBC and DNT Students",
+  "provider": "Department of Social Justice & Empowerment (Backward Classes), Ministry of Social Justice & Empowerment",
+  "providerType": "central",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "Full tuition (up to ₹2 lakh/yr private) + ₹3,000/month + ₹5,000 books + ₹45,000 laptop",
+  "amountMax": 286000,
+  "opensOn": "2026-06-01",
+  "closesOn": "2026-12-31",
+  "mode": "online",
+  "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
+  "sourceUrl": "https://scholarships.gov.in/public/schemeGuidelines/ApprovedmodifieddraftofTopClassCollege.pdf",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A Government of India scholarship that gives full financial support to OBC, EBC and DNT students admitted to notified 'top class' institutions such as IITs, IIMs, NITs, AIIMS, NLUs, NIFTs, NIDs, IHMs and NAAC A+/A++ or top-100 NIRF colleges. Each institution has a fixed number of slots, filled on entrance merit.",
+  "benefits": [
+    "Full tuition fee and non-refundable charges (capped at ₹2 lakh a year in private institutions; ₹3.72 lakh for commercial pilot training at private flying clubs)",
+    "Living expenses of ₹3,000 a month",
+    "Books and stationery: ₹5,000 a year",
+    "One-time ₹45,000 for a computer or laptop with accessories",
+    "Paid by DBT to you; pay your fee to the institute within a month"
+  ],
+  "eligibilityText": [
+    "OBC, EBC or DNT students (OBC students get preference)",
+    "Total family income from all sources up to ₹2.5 lakh a year",
+    "Admitted to a full-time course at an institution notified under the scheme",
+    "Mainly 1st-year students; unused slots can go to 2nd, 3rd and 4th-year students on merit",
+    "30% of slots reserved for girls; not for more than 2 siblings in a family"
+  ],
+
+  "rules": [
+    {
+      "field": "category",
+      "op": "eq",
+      "value": "OBC",
+      "hard": true,
+      "label": "OBC, EBC or DNT students"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 250000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹2.5 lakh a year"
+    }
+  ],
+  "renewal": {
+    "text": "Apply again on NSP every year, even for renewal. It stops if you are not promoted to the next semester or year."
+  },
+
+  "documents": [
+    { "id": "caste-certificate", "name": "OBC / EBC / DNT certificate" },
+    { "id": "income-certificate", "name": "Family income certificate" },
+    { "id": "admission-proof", "name": "Admission rank and fee details" },
+    {
+      "id": "sibling-affidavit",
+      "name": "Affidavit that you are not the third sibling getting this scholarship"
+    },
+    { "id": "bank-aadhaar-seeded", "name": "Bank account in your name, linked with Aadhaar" }
+  ],
+  "steps": [
+    {
+      "title": "Check your institute is notified",
+      "text": "Ask your institute's scholarship office whether it is on the PM YASASVI Top Class list and how many slots it has."
+    },
+    {
+      "title": "Apply on NSP",
+      "text": "Apply on the National Scholarship Portal for 'PM YASASVI Central Sector Scheme of Top Class Education in College for OBC, EBC and DNT Students'. Upload income and caste certificates, bank details, admission rank and fee details."
+    },
+    {
+      "title": "Institute verification",
+      "text": "Your institute verifies only as many applications as it has slots (usually by 31 October). Check your NSP status after that."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "Scheme guidelines (as amended from 2023-24)",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/ApprovedmodifieddraftofTopClassCollege.pdf"
+    }
+  ],
+  "importantDates": [
+    { "label": "Applications open", "date": "2026-06-01" },
+    { "label": "Last date for students", "date": "2026-12-31" }
+  ],
+  "notes": [
+    "2026-12-05: income limit, amounts, 30% girls, 2-sibling rule, institution criteria and 'apply every year' from the guidelines (as amended from 2023-24) linked on NSP. Dates from the NSP 2026-27 scheme list.",
+    "UNEXPRESSIBLE: the profile's category list has no EBC or DNT option, so the rule only checks OBC. EBC/DNT students recorded under another category will see 'not eligible' and should read eligibilityText.",
+    "UNEXPRESSIBLE: 'admitted to a notified institution' can't be a rule.",
+    "amountMax ≈ ₹2 lakh tuition + ₹36,000 living + ₹5,000 books + ₹45,000 laptop in the first year.",
+    "Genuineness: MoSJE scheme on NSP; payments by DBT."
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "reliance-foundation-ug",
+  "name": "Reliance Foundation Undergraduate Scholarship",
+  "provider": "Reliance Foundation",
+  "providerType": "private",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "Up to ₹2 lakh over the degree",
+  "amountMax": 200000,
+  "opensOn": "2026-08-15",
+  "closesOn": "2026-10-05",
+  "mode": "online",
+  "portal": {
+    "name": "Reliance Foundation Scholarships",
+    "url": "https://scholarships.reliancefoundation.org"
+  },
+  "sourceUrl": "https://scholarshipportal.reliancefoundation.org/Guidance%20to%20Applicants%20UG.pdf",
+  "verifiedOn": "2026-12-04",
+
+  "about": "A merit-cum-means scholarship from Reliance Foundation for 5,000 first-year undergraduates every year, in any stream. Selection uses an online aptitude test plus your academic and family details.",
+  "benefits": [
+    "Up to ₹2 lakh over the length of your UG degree",
+    "Leadership programmes, mentorship, workshops and the Reliance Foundation scholar and alumni network"
+  ],
+  "eligibilityText": [
+    "First year of a regular, full-time undergraduate degree in any stream",
+    "Merit-cum-means: household income and Class 12 marks both count",
+    "Must take the online aptitude test (verbal, analytical/logical and numerical ability)"
+  ],
+
+  "rules": [
+    {
+      "field": "yearOfStudy",
+      "op": "eq",
+      "value": 1,
+      "hard": true,
+      "label": "First year of a full-time UG degree"
+    }
+  ],
+
+  "documents": [
+    { "id": "aadhaar", "name": "Aadhaar card" },
+    { "id": "marks-cards", "name": "Class 10 and 12 marks cards" },
+    { "id": "bonafide-certificate", "name": "Bonafide certificate from your college" },
+    { "id": "income-proof", "name": "Household income proof" },
+    {
+      "id": "disability-certificate",
+      "name": "Disability certificate",
+      "note": "Only if applicable"
+    },
+    { "id": "photo", "name": "Passport-size photo" }
+  ],
+  "steps": [
+    {
+      "title": "Apply online",
+      "text": "Register on the Reliance Foundation Scholarships portal with a personal email (not your college email) and fill your personal, family and academic details exactly as in your documents."
+    },
+    {
+      "title": "Upload documents",
+      "text": "Upload clear copies of the documents; DigiLocker is recommended. You can't edit after final submission."
+    },
+    {
+      "title": "Add bank details and take the aptitude test",
+      "text": "Submit your bank account and PAN details, try the practice test, then take the online aptitude test with camera on, in one sitting."
+    },
+    {
+      "title": "Wait for the result",
+      "text": "Applications are evaluated and documents verified. Selected scholars are told through the registered email and phone. For help, send \"Hi\" on WhatsApp to 7977 100 100."
+    }
+  ],
+  "importantDates": [
+    { "label": "Applications open", "date": "2026-08-15" },
+    { "label": "Applications close", "date": "2026-10-05" },
+    { "label": "Aptitude test closes", "date": "2026-10-18" },
+    { "label": "Results announced", "date": "2026-12-28" }
+  ],
+  "helpline": {
+    "phone": "(011) 4117 1414",
+    "email": "RF.UGScholarships@reliancefoundation.org"
+  },
+  "notes": [
+    "2026-12-04: 5,000 awards, up to ₹2 lakh, first-year full-time UG in any stream, aptitude test, documents and 2026-27 dates from Reliance Foundation's own Guidance to Applicants UG 2026-27 PDF.",
+    "The 2026-27 cycle closed on 5 Oct 2026. Keep the file for the 2027-28 cycle and update the dates when announced.",
+    "UNVERIFIED: income limit. Aggregators say household income under ₹15 lakh with preference under ₹2.5 lakh, but the guidance PDF doesn't state a limit (it's in the FAQ, which we couldn't read). No income rule added.",
+    "Genuineness: Reliance Foundation's 2025-26 results release (27 Dec 2025) says 5,100 selected from over 1,25,000 applications; 83% from families earning under ₹2.5 lakh; 33,471 students supported to date."
+  ]
+}

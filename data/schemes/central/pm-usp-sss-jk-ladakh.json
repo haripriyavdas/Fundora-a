@@ -1,0 +1,136 @@
+{
+  "id": "pm-usp-sss-jk-ladakh",
+  "name": "PM-USP Special Scholarship Scheme for Jammu & Kashmir and Ladakh (SSS J&K and Ladakh)",
+  "provider": "Department of Higher Education, Ministry of Education (run by AICTE)",
+  "providerType": "central",
+  "aidType": "feeWaiver",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["JK", "LA"],
+
+  "amount": "Fees up to ₹30,000–₹3 lakh + ₹1 lakh / year maintenance",
+  "amountMax": 400000,
+  "mode": "onlineAndOffline",
+  "portal": {
+    "name": "AICTE SSS J&K and Ladakh",
+    "url": "https://www.aicte.gov.in/bureaus/jk"
+  },
+  "sourceUrl": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/PM_USPY(SSSJKL)SchemeSpecifications.pdf",
+  "verifiedOn": "2026-12-04",
+
+  "about": "A Ministry of Education scheme that pays college fees and a yearly maintenance allowance for students from Jammu & Kashmir and Ladakh who study outside the two UTs. 5,000 fresh scholarships a year, allotted through AICTE's online counselling.",
+  "benefits": [
+    "Academic fees paid to your college: up to ₹30,000 a year for general degrees, ₹1.25 lakh for professional/engineering courses (incl. B.Sc Nursing, B.Pharm, B.Arch, HMCT, BA LLB at NLUs), ₹3 lakh for MBBS/BDS",
+    "₹1 lakh a year maintenance allowance for hostel, mess, books and other costs, paid to you in monthly instalments",
+    "The college can't charge you fees above the ceiling"
+  ],
+  "eligibilityText": [
+    "Domicile of the UT of Jammu & Kashmir or Ladakh",
+    "Passed Class 12 from a JKBOSE or CBSE school in J&K or Ladakh (or a J&K/Ladakh polytechnic diploma for lateral entry)",
+    "Family income up to ₹8 lakh a year",
+    "Admission to a listed institution outside J&K and Ladakh through AICTE counselling (or on your own to IITs, NITs and other national institutes)",
+    "Not for open university, diploma, PG or management quota students, or students with another government scholarship"
+  ],
+
+  "rules": [
+    {
+      "field": "domicileState",
+      "op": "in",
+      "value": ["JK", "LA"],
+      "hard": true,
+      "label": "Domicile of Jammu & Kashmir or Ladakh"
+    },
+    {
+      "field": "institutionState",
+      "op": "notIn",
+      "value": ["JK", "LA"],
+      "hard": true,
+      "label": "Studying at a college outside J&K and Ladakh"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 800000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹8 lakh a year"
+    },
+    {
+      "field": "hasOtherScholarship",
+      "op": "eq",
+      "value": false,
+      "label": "Not getting any other central, state or UT scholarship"
+    }
+  ],
+  "renewal": {
+    "text": "Renewed each year with good conduct and the attendance your college requires. Failing once gives one more chance; failing twice ends it. Renew on the National Scholarship Portal."
+  },
+
+  "documents": [
+    { "id": "domicile-certificate", "name": "Domicile certificate of J&K or Ladakh" },
+    {
+      "id": "marks-cards",
+      "name": "Class 10 and 12 certificates",
+      "note": "Or polytechnic diploma for lateral entry"
+    },
+    {
+      "id": "income-certificate",
+      "name": "Income certificate",
+      "note": "Issued by the competent authority of J&K or Ladakh"
+    },
+    {
+      "id": "caste-certificate",
+      "name": "Caste certificate",
+      "note": "Only if applying under SC, ST, SEBC or EWS quota"
+    },
+    {
+      "id": "disability-certificate",
+      "name": "Disability certificate",
+      "note": "Only for students with 40% or more disability"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Register on the AICTE portal",
+      "text": "Register for SSS J&K and Ladakh on the AICTE portal with the details exactly as on your Class 12 registration."
+    },
+    {
+      "title": "Verify documents at a Facilitation Centre",
+      "text": "Take your original documents to the nearest Facilitation Centre in J&K or Ladakh and keep the verification report."
+    },
+    {
+      "title": "Choice filling and counselling",
+      "text": "Fill your college choices on the portal and attend online counselling. Seats are allotted on merit."
+    },
+    {
+      "title": "Join and upload your joining report",
+      "text": "After joining the college, upload your joining report on the portal before the last date so your fees and allowance are released."
+    }
+  ],
+  "offline": {
+    "summary": "Your original documents are verified in person after you register online.",
+    "where": "Any Facilitation Centre set up by the UTs of J&K and Ladakh",
+    "when": "After online registration and before choice filling",
+    "carry": [
+      "Domicile certificate",
+      "Class 10 and 12 certificates",
+      "Income certificate",
+      "Caste or disability certificate, if applicable"
+    ],
+    "tip": "Collect the document verification report; choice filling opens only after verification."
+  },
+  "officialDocuments": [
+    {
+      "title": "SSS J&K and Ladakh scheme specifications 2025-26",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/PM_USPY(SSSJKL)SchemeSpecifications.pdf"
+    }
+  ],
+  "notes": [
+    "2026-12-04: amounts, eligibility, exclusions and process from the 2025-26 scheme specifications that NSP links for 2026-27.",
+    "closesOn left out: the AICTE page shows 2026-27 counselling already ran (third round 21–23 Sept 2026). The 2027-28 registration dates aren't announced. NSP renewal for 2026-27 closed 31-10-2026.",
+    "aidType feeWaiver because fees are paid straight to the college; it also gives ₹1 lakh maintenance. amountMax = ₹3 lakh fee ceiling (medical) + ₹1 lakh.",
+    "UNEXPRESSIBLE: 'Class 12 from JKBOSE/CBSE in J&K/Ladakh' and 'listed institution' can't be rules.",
+    "Genuineness: running since 2011. ThePrint (2025) reported J&K students complaining that maintenance instalments were late; fee payments go directly to colleges."
+  ]
+}

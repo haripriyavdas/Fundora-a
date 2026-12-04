@@ -1,0 +1,110 @@
+{
+  "id": "national-scholarship-st-higher-education",
+  "name": "National Scholarship for Higher Education of ST Students (formerly Top Class Education for ST)",
+  "provider": "Ministry of Tribal Affairs, Government of India",
+  "providerType": "central",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "Full tuition (up to ₹2.5 lakh/yr private) + ₹3,000/month + ₹5,000 books + ₹45,000 computer",
+  "amountMax": 336000,
+  "opensOn": "2026-06-01",
+  "closesOn": "2026-12-31",
+  "mode": "online",
+  "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
+  "sourceUrl": "https://scholarships.gov.in/public/schemeGuidelines/tribalfellowshipguideline.pdf",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A fully funded Ministry of Tribal Affairs scholarship for Scheduled Tribe students studying at one of about 250 notified premier institutions. There is no cap on slots: every eligible, verified student gets it.",
+  "benefits": [
+    "Full admission fee, tuition and non-refundable charges (capped at ₹2.5 lakh a year in private institutions)",
+    "Stipend of ₹3,000 a month",
+    "Books and stationery: ₹5,000 a year, no bills needed",
+    "One-time ₹45,000 for a desktop or laptop and accessories"
+  ],
+  "eligibilityText": [
+    "Scheduled Tribe students",
+    "Family income from all sources up to ₹6 lakh a year (no income limit for orphans supported by a guardian)",
+    "Admission to a notified institution and course (list in Annexure I of the guidelines)",
+    "Management quota admissions in private institutes are not eligible",
+    "Can't take any other central or state scholarship for the same course; students at notified institutes can't use the ST Post-Matric scheme"
+  ],
+
+  "rules": [
+    {
+      "field": "category",
+      "op": "eq",
+      "value": "ST",
+      "hard": true,
+      "label": "Scheduled Tribe students"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 600000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹6 lakh a year"
+    },
+    {
+      "field": "hasOtherScholarship",
+      "op": "eq",
+      "value": false,
+      "label": "Not getting another central or state scholarship for this course"
+    }
+  ],
+  "renewal": {
+    "text": "Continues until the course ends, subject to satisfactory performance certified by your institute. Renew on NSP each year."
+  },
+
+  "documents": [
+    { "id": "caste-certificate", "name": "ST certificate" },
+    {
+      "id": "income-certificate",
+      "name": "Family income certificate",
+      "note": "Needed once, at admission; Form-16 accepted for salaried parents"
+    },
+    { "id": "admission-proof", "name": "Admission proof and fee receipt" },
+    { "id": "bank-aadhaar-seeded", "name": "Bank account in your name, linked with Aadhaar" }
+  ],
+  "steps": [
+    {
+      "title": "Check your institute is on the list",
+      "text": "Check Annexure I of the guidelines, or ask your institute, whether your institute and course are notified."
+    },
+    {
+      "title": "Apply on NSP",
+      "text": "Apply on the National Scholarship Portal for 'National Fellowship and Scholarship for Higher Education of ST Students - Scholarship' and upload your documents."
+    },
+    {
+      "title": "Institute verification",
+      "text": "Your institute's nodal officer checks your original documents and verifies the application online. The institute can't charge a fee for this."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "Scheme guidelines",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/tribalfellowshipguideline.pdf"
+    },
+    {
+      "title": "FAQ for students",
+      "kind": "faq",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/tribalfellowshipfaq.pdf"
+    }
+  ],
+  "importantDates": [
+    { "label": "Applications open", "date": "2026-06-01" },
+    { "label": "Last date for students", "date": "2026-12-31" }
+  ],
+  "notes": [
+    "2026-12-05: income limit, amounts, no slot cap, 252 notified institutions, management-quota exclusion and no-other-scholarship rule from Part B of the Ministry of Tribal Affairs guidelines linked on NSP. Dates from the NSP 2026-27 scheme list.",
+    "Orphans supported by a guardian have no income limit; the soft income rule may show them 'almost eligible'.",
+    "UNEXPRESSIBLE: 'notified institution and course' can't be a rule.",
+    "amountMax ≈ ₹2.5 lakh tuition + ₹36,000 stipend + ₹5,000 books + ₹45,000 computer.",
+    "Genuineness: Ministry of Tribal Affairs scheme on NSP; payments by DBT."
+  ]
+}

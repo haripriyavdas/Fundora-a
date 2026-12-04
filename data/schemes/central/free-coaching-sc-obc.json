@@ -1,0 +1,112 @@
+{
+  "id": "free-coaching-sc-obc",
+  "name": "Free Coaching for SCs, OBCs and Beneficiaries of PM CARES Children Scheme",
+  "provider": "Dr. Ambedkar Foundation, Ministry of Social Justice & Empowerment (through Central Universities)",
+  "providerType": "central",
+  "aidType": "coaching",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "Free coaching (fee up to ₹75,000) + ₹4,000 / month stipend",
+  "amountMax": 123000,
+  "opensOn": "2026-08-03",
+  "closesOn": "2026-12-31",
+  "mode": "online",
+  "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
+  "sourceUrl": "https://scholarships.gov.in/public/schemeGuidelines/guid_3108.pdf",
+  "verifiedOn": "2026-12-05",
+
+  "about": "Free coaching at empanelled Central Universities for SC and OBC students from low-income families, for exams such as UPSC, SSC, banking, JEE, NEET, CAT, CLAT, GATE, GRE and NDA. 3,500 students a year. Final-year undergraduates can join coaching for graduate-level exams.",
+  "benefits": [
+    "Coaching fee paid (up to ₹20,000–₹75,000 depending on the exam)",
+    "Stipend of ₹4,000 a month for up to 12 months",
+    "₹15,000 extra for interview coaching if you clear UPSC or State PSC mains"
+  ],
+  "eligibilityText": [
+    "SC or OBC students with total family income up to ₹8 lakh a year",
+    "PM CARES Children Scheme beneficiaries are eligible with no caste or income limit",
+    "Graduate-level exams: only final-year UG students or graduates, with at least 50% in Class 12",
+    "Class 12-level exams (JEE, NEET): at least 50% in Class 10",
+    "Can be used at most twice, and not alongside any other government coaching scheme",
+    "30% of seats in each category are for girls"
+  ],
+
+  "rules": [
+    {
+      "field": "category",
+      "op": "in",
+      "value": ["SC", "OBC"],
+      "hard": true,
+      "label": "SC or OBC students"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 800000,
+      "nearMargin": 50000,
+      "label": "Family income up to ₹8 lakh a year"
+    },
+    {
+      "field": "class12Percent",
+      "op": "gte",
+      "value": 50,
+      "nearMargin": 5,
+      "label": "At least 50% in Class 12 (for graduate-level exams)"
+    }
+  ],
+
+  "documents": [
+    { "id": "caste-certificate", "name": "SC or OBC certificate" },
+    {
+      "id": "income-certificate",
+      "name": "Income certificate",
+      "note": "Self-employed parents: from a revenue officer not below Tehsildar; employed parents: from the employer"
+    },
+    { "id": "marks-cards", "name": "Class 10 and 12 marks cards" },
+    {
+      "id": "pm-cares-certificate",
+      "name": "PM CARES beneficiary certificate",
+      "note": "Only for PM CARES Children Scheme beneficiaries"
+    },
+    { "id": "bank-aadhaar-seeded", "name": "Bank account linked with Aadhaar" }
+  ],
+  "steps": [
+    {
+      "title": "Find a Central University offering your exam",
+      "text": "Each empanelled Central University runs up to 4 courses. Watch their advertisements and the NSP listing."
+    },
+    {
+      "title": "Apply online",
+      "text": "Apply online for the scheme on NSP and to the Central University. Offline applications are not accepted."
+    },
+    {
+      "title": "Attend coaching",
+      "text": "Attendance is Aadhaar-biometric. Missing more than four days a month without a valid reason can cancel your stipend."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "Free Coaching Scheme guidelines (from 2024-25)",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/guid_3108.pdf"
+    },
+    {
+      "title": "Free Coaching FAQ",
+      "kind": "faq",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/faq_3108.pdf"
+    }
+  ],
+  "importantDates": [
+    { "label": "Applications open", "date": "2026-08-03" },
+    { "label": "Last date for students", "date": "2026-12-31" }
+  ],
+  "notes": [
+    "2026-12-05: target groups, ₹8 lakh income, 50% marks rules, twice-only limit, 3,500 slots, ₹4,000 stipend, fee caps and Central University model from the guidelines (applicable from 2024-25) linked on NSP. Dates from the NSP 2026-27 scheme list.",
+    "UNEXPRESSIBLE: PM CARES Children Scheme beneficiaries qualify with no caste or income limit, but the profile has no field for this; they will see 'not eligible' and should read eligibilityText.",
+    "The class12Percent rule applies to graduate-level exams; for JEE/NEET coaching the check is 50% in Class 10.",
+    "amountMax = ₹75,000 top fee + ₹48,000 stipend."
+  ]
+}

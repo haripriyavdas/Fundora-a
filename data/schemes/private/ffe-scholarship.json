@@ -1,0 +1,81 @@
+{
+  "id": "ffe-scholarship",
+  "name": "Foundation For Excellence (FFE) Scholarship",
+  "provider": "Foundation For Excellence",
+  "providerType": "private",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["engineering", "computer-it", "medicine", "law"],
+  "states": ["ALL"],
+
+  "amount": "Need-based; amount not published",
+  "opensOn": "2026-08-01",
+  "mode": "online",
+  "portal": { "name": "FFE Scholarships", "url": "https://ffe.org/scholarships/" },
+  "sourceUrl": "https://ffe.org/scholarships/",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A US-India non-profit that funds high-ranking students from low-income families in B.E./B.Tech, integrated M.Tech, MBBS and LLB. Open to all castes, communities, genders and religions.",
+  "benefits": [
+    "Scholarship for your degree, renewed each year",
+    "Amount isn't published on the FFE site"
+  ],
+  "eligibilityText": [
+    "First-year B.E./B.Tech, 5-year integrated M.Tech, MBBS or LLB",
+    "Passed Class 12 in 2024 or later",
+    "Gross family income below ₹4 lakh a year",
+    "Entrance rank within FFE's limits, e.g. JEE Main AIR up to 1,30,000 (10,000 for some states), NEET AIR up to 50,000, CLAT up to 7,000 (full tables on the FFE page)"
+  ],
+
+  "rules": [
+    {
+      "field": "yearOfStudy",
+      "op": "eq",
+      "value": 1,
+      "hard": true,
+      "label": "First-year students only"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 400000,
+      "nearMargin": 50000,
+      "label": "Family income below ₹4 lakh a year"
+    }
+  ],
+
+  "documents": [
+    { "id": "class12-marksheet", "name": "Class 12 marks sheet" },
+    { "id": "entrance-rank", "name": "Entrance exam rank certificate" },
+    { "id": "counselling-letter", "name": "Counselling / allotment letter" },
+    {
+      "id": "income-proof",
+      "name": "Family income certificate",
+      "note": "Or 3 months' salary slips or income tax return"
+    },
+    { "id": "aadhaar", "name": "Aadhaar card" },
+    { "id": "fee-receipt", "name": "Tuition, hostel and mess fee receipts" },
+    { "id": "bank-passbook", "name": "Bank passbook" },
+    { "id": "bonafide-certificate", "name": "College bonafide certificate" },
+    { "id": "fee-structure", "name": "College fee structure" },
+    { "id": "parent-declaration", "name": "Parent / guardian declaration" }
+  ],
+  "steps": [
+    {
+      "title": "Apply on the FFE site",
+      "text": "Enter your name, mobile and email on the FFE scholarships page to start the application, then upload the documents."
+    },
+    {
+      "title": "Renew every year",
+      "text": "Renewals are done through the FFE scholar login."
+    }
+  ],
+  "helpline": { "phone": "+91 80 2520 1925", "email": "scholarships@ffe.org" },
+  "notes": [
+    "2026-12-05: courses, first-year rule, income (< ₹4 lakh), Class 12 after 2024, rank tables, documents and contacts from ffe.org/scholarships. The page says the season began 1 Aug 2026 and shows no closing date.",
+    "UNVERIFIED: amount not on the page; no amountMax.",
+    "UNEXPRESSIBLE: entrance-rank limits can't be rules. 'Integrated M.Tech' maps to engineering/computer-it.",
+    "The source says below ₹4 lakh; the rule uses 400,000 so the reason text reads cleanly (a student at exactly ₹4 lakh shows eligible).",
+    "Genuineness: FFE has run in India since 1994; official site and India office contacts listed."
+  ]
+}

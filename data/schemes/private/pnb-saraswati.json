@@ -1,0 +1,64 @@
+{
+  "id": "pnb-saraswati",
+  "name": "PNB Saraswati Education Loan for Girl Students",
+  "provider": "Punjab National Bank",
+  "providerType": "bank",
+  "aidType": "loan",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "Need-based loan; no collateral up to ₹7.5 lakh",
+  "closesOn": null,
+  "mode": "online",
+  "portal": { "name": "PM-Vidyalaxmi portal", "url": "https://pmvidyalaxmi.co.in/" },
+  "sourceUrl": "https://pnb.bank.in/pnbsaraswatiloan.html",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A Punjab National Bank education loan scheme for female students. The loan is need-based, and no collateral is needed up to ₹7.5 lakh when a parent is joint borrower.",
+  "benefits": [
+    "Need-based finance for your course",
+    "No collateral up to ₹7.5 lakh (parent as joint borrower)"
+  ],
+  "eligibilityText": [
+    "Female students",
+    "Resident Indian",
+    "Admitted after Class 12 through an entrance test or merit",
+    "Above ₹7.5 lakh, tangible collateral acceptable to the bank"
+  ],
+
+  "rules": [
+    {
+      "field": "gender",
+      "op": "eq",
+      "value": "female",
+      "hard": true,
+      "label": "Girl students"
+    },
+    {
+      "field": "nationality",
+      "op": "eq",
+      "value": "indian",
+      "hard": true,
+      "label": "Resident Indians"
+    }
+  ],
+
+  "documents": [
+    { "id": "admission-letter", "name": "Admission letter" },
+    { "id": "fee-structure", "name": "Fee structure" },
+    { "id": "marks-cards", "name": "Academic records" },
+    { "id": "kyc", "name": "KYC of student and parent" }
+  ],
+  "steps": [
+    {
+      "title": "Apply",
+      "text": "Apply through the PM-Vidyalaxmi portal (choose Punjab National Bank) or at a PNB branch."
+    }
+  ],
+  "helpline": { "phone": "1800 180 8888 (loans)" },
+  "notes": [
+    "2026-12-05: 'Support Female Students', need-based finance, ₹7.5 lakh collateral threshold and eligibility from the PNB Saraswati page (partly a model summary). Helpline from PNB home page.",
+    "UNVERIFIED: interest rate (linked to MCLR page, not read), girls' concession and document list."
+  ]
+}

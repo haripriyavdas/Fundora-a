@@ -1,0 +1,116 @@
+{
+  "id": "ishan-uday",
+  "name": "Ishan Uday Special Scholarship Scheme for North Eastern Region",
+  "provider": "University Grants Commission (UGC)",
+  "providerType": "central",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["AR", "AS", "MN", "ML", "MZ", "NL", "SK", "TR"],
+
+  "amount": "₹8,000 / month for 10 months",
+  "amountMax": 80000,
+  "opensOn": "2026-09-16",
+  "closesOn": "2026-12-31",
+  "mode": "online",
+  "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
+  "sourceUrl": "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_ISHAN%20UDAY_2324.pdf",
+  "verifiedOn": "2026-12-04",
+
+  "about": "A UGC scholarship for students from the North Eastern states who passed Class 12 from a school in the region and joined the first year of a UG degree anywhere in India. 10,000 scholarships a year, chosen on state-wise Class 12 merit.",
+  "benefits": [
+    "₹8,000 a month for 10 months a year, for the whole UG course",
+    "Paid straight to your bank account through DBT"
+  ],
+  "eligibilityText": [
+    "Domicile certificate of a North Eastern state (Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim or Tripura)",
+    "Passed Class 12 from a school in the North Eastern Region",
+    "Admitted to the first year of your first UG degree, in regular full-time mode (not open, distance or part-time), at a NAAC-accredited college, a government-funded institution or an Institution of National Importance",
+    "Parents' income below ₹4.5 lakh a year",
+    "Management quota admissions are not eligible; half the slots are for arts, humanities, social sciences, law and management, half for science, engineering, medicine, agriculture and technical courses"
+  ],
+
+  "rules": [
+    {
+      "field": "domicileState",
+      "op": "in",
+      "value": ["AR", "AS", "MN", "ML", "MZ", "NL", "SK", "TR"],
+      "hard": true,
+      "label": "Domicile of a North Eastern state"
+    },
+    {
+      "field": "yearOfStudy",
+      "op": "eq",
+      "value": 1,
+      "hard": true,
+      "label": "First year of your first UG degree"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 450000,
+      "nearMargin": 50000,
+      "label": "Parents' income below ₹4.5 lakh a year"
+    }
+  ],
+  "renewal": {
+    "text": "Renewed every year on NSP if you are promoted to the next year, keep good conduct and the attendance your college requires. Changing course or college ends the scholarship."
+  },
+
+  "documents": [
+    { "id": "domicile-certificate", "name": "Domicile certificate of a North Eastern state" },
+    {
+      "id": "income-certificate",
+      "name": "Parents' income certificate",
+      "note": "From the competent authority"
+    },
+    {
+      "id": "class12-marksheet",
+      "name": "Class 12 marks card",
+      "note": "From a school in the North Eastern Region"
+    },
+    {
+      "id": "bank-aadhaar-seeded",
+      "name": "Bank account in your name, linked with Aadhaar"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Apply on NSP",
+      "text": "Apply online on the National Scholarship Portal. You don't upload certificates there."
+    },
+    {
+      "title": "Give documents to your college",
+      "text": "Hand your domicile certificate, income certificate and marks card to your college so it can verify your online application."
+    },
+    {
+      "title": "Check the result",
+      "text": "Results usually come out on NSP in November or December and are also posted on the UGC website."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "Ishan Uday guidelines",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/Guidelines_ISHAN%20UDAY_2324.pdf"
+    },
+    {
+      "title": "Ishan Uday FAQ",
+      "kind": "faq",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/FAQ/FAQ_Ishanuday.pdf"
+    }
+  ],
+  "importantDates": [
+    { "label": "Applications open", "date": "2026-09-16" },
+    { "label": "Last date for students", "date": "2026-12-31" }
+  ],
+  "notes": [
+    "2026-12-04: amount, 10,000 slots, eligibility and renewal from the UGC guidelines (titled 2021, the file NSP links for 2026-27). Dates from the NSP scheme list (updated Nov 2026).",
+    "Some aggregator sites say ₹5,400 or ₹7,800 a month (old rates). The guidelines NSP links today say ₹8,000 a month for 10 months.",
+    "The source says below ₹4.5 lakh; the rule uses 450,000 so the reason text reads cleanly (a student at exactly ₹4.5 lakh shows eligible).",
+    "UNEXPRESSIBLE: 'passed Class 12 from a school in NER', 'first degree only' and 'eligible institution type' can't be rules; they're in eligibilityText.",
+    "Genuineness: UGC scheme on NSP since 2014; no widespread non-payment reports found. Delays mostly come from Aadhaar seeding and PFMS validation."
+  ]
+}

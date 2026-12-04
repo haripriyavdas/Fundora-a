@@ -1,0 +1,116 @@
+{
+  "id": "post-matric-disability",
+  "name": "Post-Matric Scholarship for Students with Disabilities",
+  "provider": "Department of Empowerment of Persons with Disabilities (DEPwD), Ministry of Social Justice & Empowerment",
+  "providerType": "central",
+  "aidType": "scholarship",
+  "level": "UG",
+  "courses": ["ALL"],
+  "states": ["ALL"],
+
+  "amount": "Fees up to ₹1.4 lakh/yr + ₹650–1,200/month + book and disability allowances",
+  "amountMax": 169900,
+  "opensOn": "2026-07-25",
+  "closesOn": "2026-12-31",
+  "mode": "online",
+  "portal": { "name": "National Scholarship Portal", "url": "https://scholarships.gov.in" },
+  "sourceUrl": "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf",
+  "verifiedOn": "2026-12-05",
+
+  "about": "A Government of India scholarship for students with a benchmark disability (40% or more) studying any recognised course after Class 10, including undergraduate degrees and correspondence courses. 17,000 slots a year (fresh and renewal), 50% for girls, given in order of disability percentage.",
+  "benefits": [
+    "Admission and tuition fee reimbursed up to ₹1.40 lakh a year",
+    "Other compulsory fees (library, sports, medical exam) up to ₹10,000 a year",
+    "Maintenance: ₹1,200 a month for hostellers, ₹650 a month for day scholars",
+    "Disability allowance: ₹4,000 a year for visual or intellectual disability, ₹2,000 a year for others",
+    "Book allowance: ₹1,500 a year"
+  ],
+  "eligibilityText": [
+    "Benchmark disability of 40% or more, with a certificate from a competent authority",
+    "Parents' income up to ₹2.5 lakh a year",
+    "Any recognised post-matric course, up to Master's level, including distance and correspondence courses",
+    "Not more than two children with disabilities of the same parents",
+    "No other scholarship or stipend at the same time"
+  ],
+
+  "rules": [
+    {
+      "field": "disability.has",
+      "op": "isTrue",
+      "hard": true,
+      "label": "Students with a disability"
+    },
+    {
+      "field": "disability.percent",
+      "op": "gte",
+      "value": 40,
+      "hard": true,
+      "label": "Disability of 40% or more"
+    },
+    {
+      "field": "familyIncome",
+      "op": "lte",
+      "value": 250000,
+      "nearMargin": 50000,
+      "label": "Parents' income up to ₹2.5 lakh a year"
+    },
+    {
+      "field": "hasOtherScholarship",
+      "op": "eq",
+      "value": false,
+      "label": "Not getting another scholarship or stipend"
+    }
+  ],
+  "renewal": {
+    "text": "Renewed each year if you are promoted. If you fail once it can still be renewed; after a second failure you pay your own costs until promoted."
+  },
+
+  "documents": [
+    {
+      "id": "disability-certificate",
+      "name": "Disability certificate or UDID card",
+      "note": "Showing 40% or more"
+    },
+    { "id": "income-certificate", "name": "Parents' income certificate" },
+    { "id": "fee-receipt", "name": "Tuition fee receipt" },
+    { "id": "marks-cards", "name": "Last exam marks card" },
+    { "id": "bank-aadhaar-seeded", "name": "Bank account in your name, linked with Aadhaar" }
+  ],
+  "steps": [
+    {
+      "title": "Apply on NSP",
+      "text": "Apply on the National Scholarship Portal for 'Post Matric Scholarship for Students with Disabilities' and upload your documents."
+    },
+    {
+      "title": "Get it verified",
+      "text": "Your institute and then the state verify the application on NSP. Follow up with your institute's nodal officer."
+    },
+    {
+      "title": "Selection",
+      "text": "Slots are shared state-wise. Students with a higher disability percentage are picked first; in a tie, the older student is preferred."
+    }
+  ],
+  "officialDocuments": [
+    {
+      "title": "DEPwD scholarship guidelines",
+      "kind": "guidelines",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/DEPDGuidelines_1.pdf"
+    },
+    {
+      "title": "DEPwD scholarship FAQ",
+      "kind": "faq",
+      "format": "pdf",
+      "url": "https://scholarships.gov.in/public/schemeGuidelines/DEPDFAQ.pdf"
+    }
+  ],
+  "importantDates": [
+    { "label": "Applications open", "date": "2026-07-25" },
+    { "label": "Last date for students", "date": "2026-12-31" }
+  ],
+  "notes": [
+    "2026-12-05: slots, income limit, amounts, merit by disability %, renewal and exclusions from the DEPwD guidelines linked on NSP. Dates from the NSP 2026-27 scheme list.",
+    "amountMax = ₹1.40 lakh fees + ₹10,000 misc + ₹14,400 hostel maintenance + ₹4,000 disability + ₹1,500 books.",
+    "Genuineness: DEPwD scheme on NSP; slots are fixed, so meeting the criteria doesn't guarantee an award."
+  ]
+}
